@@ -1,6 +1,6 @@
 > **Provenance migration Evernote** — la fiche native était vide ; contenu repris de « 07 - Migration EVERNOTE/03 - Les Personnages/Fiche Personnage - Antha.md » le 2026-12-10. À recouper avec la source avant validation.
 
-![[IMG_3536.png]]
+![[05 - Assets/Portraits/Antha.jpg]]
 
 Race: Humaine
 
@@ -21,3 +21,9 @@ Antha subit l'entrainement Cosmer pour devenir aspirante. au bout d'une année e
 Antha s'engagea alors au conseil des Sages des Cosmer pour gérer de façon politique. Les tension entre les peuples devenait de plus en plus insoutenable..
 
 Les évènement de la pluie d'étoile sonnèrent la sonnette d'alarme, l'aube d'une nouvelle guerre . Hank fut chargé de la mission de reconnaissance et Antha l'accompagnerait pour en faire le rapport aux conseil des sages.
+
+
+## Portrait (archive NAS)
+
+
+Le portrait le/la représente ainsi : Femme encapuchonnée tenant un immense arc/faux recourbé marqué d'une spirale. (dessin annoté du nom du personnage dans l'image). Source : NAS `1 - Main/02 - Project Wizecosm/03 - IMAGES -personnages WizeCosm` (export 1640×2360, fichier `Antha.png`), copié dans le vault le 2026-12-15.

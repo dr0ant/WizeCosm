@@ -5,6 +5,8 @@ statut: fiche-mentions (aucune backstory rédigée à ce jour)
 
 # Seguy
 
+![[05 - Assets/Portraits/Seguy.jpg]]
+
 > ⚠️ Fiche à compléter : aucun texte d'origine dans cette fiche. Ci-dessous uniquement les mentions sourcées dans d'autres fiches — ne pas canoniser au-delà.
 
 ## Mentions sourcées
@@ -44,3 +46,9 @@ statut: fiche-mentions (aucune backstory rédigée à ce jour)
 
 - Statut définitif (CANON / PROPOSITION / CONFLIT) à trancher.
 - Wikilinks à recâbler vers la nouvelle architecture.
+
+
+## Portrait (archive NAS)
+
+
+Le portrait le/la représente ainsi : Guerrier barbu à la longue lance, accompagné d'un loup. (dessin annoté du nom du personnage dans l'image). Source : NAS `1 - Main/02 - Project Wizecosm/03 - IMAGES -personnages WizeCosm` (export 1640×2360, fichier `Seguy.png`), copié dans le vault le 2026-12-15.

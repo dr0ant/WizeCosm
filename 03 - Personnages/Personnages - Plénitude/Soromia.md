@@ -1,6 +1,6 @@
 > **Provenance migration Evernote** — la fiche native était vide ; contenu repris de « 07 - Migration EVERNOTE/03 - Les Personnages/Fiche personnage - Soromia.md » le 2026-12-10. À recouper avec la source avant validation.
 
-![[IMG_0202.png]]
+![[05 - Assets/Portraits/Soromia.jpg]]
 
 Soromia est une humaine élevée par le culte de la lumière.
 
@@ -87,3 +87,9 @@ Puis dans l’accomplissement de plan de vengeance.
 Elle affrontera nottament jeanne pour un duel renegat vs lumiere. Elle testera ainsi la foi de jeanne.
 
 Elle sera notamment celle qui incitera jeanne à comprendre le Sort interdit du unholy sacrifice.
+
+
+## Portrait (archive NAS)
+
+
+Le portrait le/la représente ainsi : Femme au visage voilé/orné dans un grand cercle rituel étoilé. (dessin annoté du nom du personnage dans l'image). Source : NAS `1 - Main/02 - Project Wizecosm/03 - IMAGES -personnages WizeCosm` (export 1640×2360, fichier `Soromia.png`), copié dans le vault le 2026-12-15.

@@ -1,6 +1,6 @@
 > **Provenance migration Evernote** — la fiche native était vide ; contenu repris de « 07 - Migration EVERNOTE/03 - Les Personnages/Fiche personnage - Moal.md » le 2026-12-10. À recouper avec la source avant validation.
 
-![[IMG_0193.png]]
+![[05 - Assets/Portraits/Moal.jpg]]
 ![[2020-06-30 23.50.17.jpg]]
 ![[AeonTimelineIcon.png]]
 ![[IMG_5239.png]]
@@ -38,3 +38,9 @@ Son style de combat est à main nu (+ griffes), style art martial avec projectio
   
 
 Son rêve profond est de transformer la Terre en Immense foret.
+
+
+## Portrait (archive NAS)
+
+
+Le portrait le/la représente ainsi : Créature humanoïde velue et griffue bondissant, cape déployée — le portrait le représente sous une forme bestiale. (dessin annoté du nom du personnage dans l'image). Source : NAS `1 - Main/02 - Project Wizecosm/03 - IMAGES -personnages WizeCosm` (export 1640×2360, fichier `Moal.png`), copié dans le vault le 2026-12-15.

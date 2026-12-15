@@ -1,6 +1,6 @@
 > **Provenance migration Evernote** — la fiche native était vide ; contenu repris de « 07 - Migration EVERNOTE/03 - Les Personnages/Fiche personnage - Hank.md » le 2026-12-10. À recouper avec la source avant validation.
 
-![[IMG_0089.png]]
+![[05 - Assets/Portraits/Hank.jpg]]
 
 **Caractéristiques**:
 
@@ -64,3 +64,9 @@ manie les haches lourdes, enchantement des armes
 - Amitié de guerre avec [[Pietro]] et [[Seguy]].
 - Père adoptif d'[[Öko]].
 - Héros des Arcs : Phase 1 (retour de guerre), Phase 2 (forge de Fray, épée Mia), Arc 1 (expédition des Îles émergées) — voir `04 - Arcs/`.
+
+
+## Portrait (archive NAS)
+
+
+Le portrait le/la représente ainsi : Homme barbu et trapu tenant deux grandes haches, posture combative. (dessin annoté du nom du personnage dans l'image). Source : NAS `1 - Main/02 - Project Wizecosm/03 - IMAGES -personnages WizeCosm` (export 1640×2360, fichier `Hank.PNG`), copié dans le vault le 2026-12-15.

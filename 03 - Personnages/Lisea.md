@@ -1,6 +1,6 @@
 > **Provenance migration Evernote** — la fiche native était vide ; contenu repris de « 07 - Migration EVERNOTE/03 - Les Personnages/Fiche personnage - Liséa.md » le 2026-12-10. À recouper avec la source avant validation.
 
-![[IMG_0146.png]]
+![[05 - Assets/Portraits/Liséa.jpg]]
 
 Liséa est une Sar-Elf du premier cercle monarchique.
 
@@ -61,3 +61,9 @@ Au moment de la pluie d’étoile elle siège au conseil. Le ton monte entre ell
 Elle engagea un équipage allié à Aldisil pour aller découvrir la nouvelle source de Cosm.
 
 Elle recruta deux membre du MLC Strya et Toël avec pour objectif de pouvoir faire face à un potentiel ennemi de taille.
+
+
+## Portrait (archive NAS)
+
+
+Le portrait le/la représente ainsi : Femme elfique en robe sombre, flammes de Cosm dans chaque main (les « Burning Hands »). (dessin annoté du nom du personnage dans l'image). Source : NAS `1 - Main/02 - Project Wizecosm/03 - IMAGES -personnages WizeCosm` (export 1640×2360, fichier `Liséa.png`), copié dans le vault le 2026-12-15.

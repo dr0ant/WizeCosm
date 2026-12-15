@@ -1,6 +1,6 @@
 > **Provenance migration Evernote** — la fiche native était vide ; contenu repris de « 07 - Migration EVERNOTE/03 - Les Personnages/Fiche personnage - Trittan.md » le 2026-12-10. À recouper avec la source avant validation.
 
-![[IMG_3279.png]]
+![[05 - Assets/Portraits/Trittan.jpg]]
 ![[IMG_0340.png]]
 
 Trittan est un Amphibioïd, Capable de vivre à la fois sur terre ( pour un certain temps) et dans l’eau ( la grande majorité du temps). Il est l’héritier légitime du Royaume de Frittion.
@@ -98,3 +98,9 @@ Pendant bien longtemps il se cacha aux yeux de tous sur les côtes de Helboug ju
   
 
 Cette voix lui promettait de reconstruire son royaume et de devenir le souverain qu’il aurait du être .. cette voix c’est bien évidement celle de Paléisto qui parle à travers un artéfacte enterré près de Helboug sa terre natale.
+
+
+## Portrait (archive NAS)
+
+
+Le portrait le/la représente ainsi : Figure démoniaque enflammée à cornes tenant un trident, flammes et fumée autour d'elle. (dessin annoté du nom du personnage dans l'image). Source : NAS `1 - Main/02 - Project Wizecosm/03 - IMAGES -personnages WizeCosm` (export 1640×2360, fichier `trittan.png`), copié dans le vault le 2026-12-15.

@@ -5,7 +5,7 @@ statut: fiche canonique — points à arbitrer en fin de fiche
 
 # Pietro
 
-![[IMG_3418.png]]
+![[05 - Assets/Portraits/Pietro.jpg]]
 
 ## 📝 Informations de base
 
@@ -63,3 +63,8 @@ Peu après la grande guerre Cosmer démarre. C'est alors que Pietro fait la conn
 - Fiche originale ci-dessus.
 - Reformulation templatisée 2026-04 archivée dans `_archive/claude-reformulations-2026-04/` (non canonique : contient des inventions, voir points à arbitrer).
 
+
+## Portrait (archive NAS)
+
+
+Le portrait le/la représente ainsi : Nain barbu en armure lourde, marteau et grand bouclier orné. (dessin annoté du nom du personnage dans l'image). Source : NAS `1 - Main/02 - Project Wizecosm/03 - IMAGES -personnages WizeCosm` (export 1640×2360, fichier `Pietro.png`), copié dans le vault le 2026-12-15.

@@ -5,7 +5,7 @@ statut: fiche canonique — points à arbitrer en fin de fiche
 
 # Atriak
 
-![[2021-02-02 21.41.22.png]]
+![[05 - Assets/Portraits/Atriak.jpg]]
 
 ## 📝 Informations de base
 
@@ -52,3 +52,8 @@ Il s'associera avec Hank pour remplir les encyclopédies de minerais.
 - Fiche originale ci-dessus.
 - Reformulation templatisée 2026-04 archivée dans `_archive/claude-reformulations-2026-04/` (non canonique : contient des inventions, voir points à arbitrer).
 
+
+## Portrait (archive NAS)
+
+
+Le portrait le/la représente ainsi : Archer en armure sur des rochers au bord de l'eau, arc à la main, vagues dessinées autour. (dessin annoté du nom du personnage dans l'image). Source : NAS `1 - Main/02 - Project Wizecosm/03 - IMAGES -personnages WizeCosm` (export 1640×2360, fichier `Atriak.png`), copié dans le vault le 2026-12-15.

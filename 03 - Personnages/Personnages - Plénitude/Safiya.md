@@ -1,6 +1,6 @@
 > **Provenance migration Evernote** — la fiche native était vide ; contenu repris de « 07 - Migration EVERNOTE/03 - Les Personnages/Fiche personnage - Safiya.md » le 2026-12-10. À recouper avec la source avant validation.
 
-![[IMG_3278.png]]
+![[05 - Assets/Portraits/Safiya.jpg]]
 
 ![[IMG_0237.png]]
 
@@ -120,3 +120,9 @@ Safiya elle, seule mourru devorée par ses bêtes réanimées des mort par Palé
 ## 🔗 Mentions dans les notes Univers (ajout 2026-12-15)
 
 - Reine de Kritia à Merketh (« Les Hommes », 00 - Univers) — double rôle reine/lieutenante Plénitude à arbitrer.
+
+
+## Portrait (archive NAS)
+
+
+Le portrait le/la représente ainsi : Femme en tenue cérémonielle debout devant un panneau d'arbres stylisés, grande panthère noire à ses pieds. (dessin annoté du nom du personnage dans l'image). Source : NAS `1 - Main/02 - Project Wizecosm/03 - IMAGES -personnages WizeCosm` (export 1640×2360, fichier `Safiya.png`), copié dans le vault le 2026-12-15.

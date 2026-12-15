@@ -5,6 +5,8 @@ statut: fiche-mentions (aucune backstory rédigée à ce jour)
 
 # Strya
 
+![[05 - Assets/Portraits/Strya.jpg]]
+
 > ⚠️ Fiche à compléter : aucun texte d'origine dans cette fiche. Ci-dessous uniquement les mentions sourcées dans d'autres fiches — ne pas canoniser au-delà.
 
 ## Mentions sourcées
@@ -30,3 +32,9 @@ statut: fiche-mentions (aucune backstory rédigée à ce jour)
 
 - Statut définitif (CANON / PROPOSITION / CONFLIT) à trancher.
 - Wikilinks à recâbler vers la nouvelle architecture.
+
+
+## Portrait (archive NAS)
+
+
+Le portrait le/la représente ainsi : Figure elfique élancée entourée de ronces et de tentacules végétales, lance à la main. (dessin annoté du nom du personnage dans l'image). Source : NAS `1 - Main/02 - Project Wizecosm/03 - IMAGES -personnages WizeCosm` (export 1640×2360, fichier `Strya.png`), copié dans le vault le 2026-12-15.

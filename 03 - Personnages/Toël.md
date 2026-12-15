@@ -5,7 +5,7 @@ statut: fiche canonique — points à arbitrer en fin de fiche
 
 # Toël
 
-![[IMG_0137.png]]
+![[05 - Assets/Portraits/Toël.jpg]]
 
 ## 📝 Informations de base
 
@@ -54,3 +54,8 @@ Ils participèrent d'ailleurs l'expédition vers les Îles émergées, et seront
 - Fiche originale ci-dessus.
 - Reformulation templatisée 2026-04 archivée dans `_archive/claude-reformulations-2026-04/` (non canonique : contient des inventions, voir points à arbitrer).
 
+
+## Portrait (archive NAS)
+
+
+Le portrait le/la représente ainsi : Homme aux longs cheveux sombres en costume clair élégant, motifs de flammes/épines autour de lui. (dessin annoté du nom du personnage dans l'image). Source : NAS `1 - Main/02 - Project Wizecosm/03 - IMAGES -personnages WizeCosm` (export 1640×2360, fichier `Toël.png`), copié dans le vault le 2026-12-15.

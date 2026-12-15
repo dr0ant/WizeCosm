@@ -5,7 +5,7 @@ statut: fiche canonique — points à arbitrer en fin de fiche
 
 # Bhaus
 
-![[IMG_0296.png]]
+![[05 - Assets/Portraits/Bhaus.jpg]]
 
 ## 📝 Informations de base
 
@@ -74,3 +74,8 @@ Aujourd'hui membre du MLC depuis 15 ans il fait équipe avec son duo SAR Elf Ydr
 - Fiche originale ci-dessus.
 - Reformulation templatisée 2026-04 archivée dans `_archive/claude-reformulations-2026-04/` (non canonique : contient des inventions, voir points à arbitrer).
 
+
+## Portrait (archive NAS)
+
+
+Le portrait le/la représente ainsi : Homme barbu en tenue claire, épée plantée devant lui, grandes ailes ou aura derrière le dos. (dessin annoté du nom du personnage dans l'image). Source : NAS `1 - Main/02 - Project Wizecosm/03 - IMAGES -personnages WizeCosm` (export 1640×2360, fichier `Bhaus.png`), copié dans le vault le 2026-12-15.

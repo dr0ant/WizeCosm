@@ -5,7 +5,7 @@ statut: fiche canonique — points à arbitrer en fin de fiche
 
 # Paléisto
 
-![[IMG_8425.jpg]]
+![[05 - Assets/Portraits/Paléisto.jpg]]
 ![[Paléisto_scheme.pdf]]
 
 ## 📝 Informations de base
@@ -70,3 +70,8 @@ Il rentrera notamment dans l'organisation Plenitude rongé par le cosms noir et 
 - Fiche originale ci-dessus.
 - Reformulation templatisée 2026-04 archivée dans `_archive/claude-reformulations-2026-04/` (non canonique : contient des inventions, voir points à arbitrer).
 
+
+## Portrait (archive NAS)
+
+
+Le portrait le/la représente ainsi : Figure encapuchonnée en robe cérémonielle portant un grand médaillon circulaire, un crâne à ses pieds et de petites créatures autour d'elle. (dessin annoté du nom du personnage dans l'image). Source : NAS `1 - Main/02 - Project Wizecosm/03 - IMAGES -personnages WizeCosm` (export 1640×2360, fichier `Paléisto.PNG`), copié dans le vault le 2026-12-15.

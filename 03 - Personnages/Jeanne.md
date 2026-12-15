@@ -1,4 +1,4 @@
-![[IMG_0073.png]]
+![[05 - Assets/Portraits/Jeanne.jpg]]
 
 > ⚠️ Fiche à compléter : image seule à ce jour, aucun texte canonique.
 
@@ -48,3 +48,9 @@
 
 - Statut définitif (CANON / PROPOSITION / CONFLIT) à trancher.
 - Wikilinks à recâbler vers la nouvelle architecture.
+
+
+## Portrait (archive NAS)
+
+
+Le portrait le/la représente ainsi : Jeune femme en armure légère tenant un grand bouclier et une masse/frondes à crampons. (dessin annoté du nom du personnage dans l'image). Source : NAS `1 - Main/02 - Project Wizecosm/03 - IMAGES -personnages WizeCosm` (export 1640×2360, fichier `Jeanne.png`), copié dans le vault le 2026-12-15.

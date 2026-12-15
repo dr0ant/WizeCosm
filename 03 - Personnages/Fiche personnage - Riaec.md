@@ -1,6 +1,6 @@
 > **Provenance migration Evernote** — note importée depuis « 07 - Migration EVERNOTE/03 - Les Personnages/Fiche personnage - Riaec.md » le 2026-12-10. Contenu non promu automatiquement au canon ; à recouper avec la source et à arbitrer.
 
-![[IMG_0281.png]]
+![[05 - Assets/Portraits/Riaec.jpg]]
 
 Riaec est un nain Yamé originaire de la cité État de Garok ([Capitale - Garok](https://www.evernote.com/shard/s328/nl/53504706/fde61424-47e1-a290-5c76-029c2936b89d/)).
 
@@ -73,3 +73,9 @@ A la fin de la guerre il se rendit à sa mine natale Garock ou il fu accueilli e
   
 
 Il participa ensuite au Tournois du MLC ou il fit ses preuves, il combattu Saulh mais perdu. Sa force fu quand même reconnue pr les anciens qui le promurent qu rang de Cosmer du MLC
+
+
+## Portrait (archive NAS)
+
+
+Le portrait le/la représente ainsi : Guerrier en armure complète à cornes, marteau d'armes. (dessin annoté du nom du personnage dans l'image). Source : NAS `1 - Main/02 - Project Wizecosm/03 - IMAGES -personnages WizeCosm` (export 1640×2360, fichier `Riaec.png`), copié dans le vault le 2026-12-15.

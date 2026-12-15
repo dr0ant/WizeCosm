@@ -1,6 +1,6 @@
 > **Provenance migration Evernote** — note importée depuis « 07 - Migration EVERNOTE/03 - Les Personnages/Fiche personnage - Irisio.md » le 2026-12-10. Contenu non promu automatiquement au canon ; à recouper avec la source et à arbitrer.
 
-![[IMG_9907.jpg]]
+![[05 - Assets/Portraits/Irisio.jpg]]
 
 Irisio est née dans une Kritia en guerre à peu près à la même époque que Safiya ( [Fiche personnage Safiya](evernote:///view/53504706/s328/3308b6e1-98b5-3d4a-7cea-645c2ecf1ddb/fdedf0e6-c0ea-4f3c-a09e-1b68631e3bce/) ).
 
@@ -31,3 +31,9 @@ Lors que Safiya monte au pouvoir des suites de son père Irisio est fait bras dr
 Sous le règne de Safiya il continue a s’entraîner pour devenir plus fort. Avec l’aide de Hapotshy il déséquilibrera son Cosm pour le rééquilibrer artificiellement. Ce processus fait de lui un des plus puissant Guerrier de Kritia. Il est surnommé le guerrier aux milles corbeaux car il voue une passion au dressage se ces oiseaux.
 
 Il se bat à l’aide de deux épée typique de Kritia forgée en mélangeant le sable roux du desert et du minerai d’obsidienne du desert.
+
+
+## Portrait (archive NAS)
+
+
+Le portrait le/la représente ainsi : Homme masqué barbu tenant deux lames courbes, oiseaux sombres derrière lui. (dessin annoté du nom du personnage dans l'image). Source : NAS `1 - Main/02 - Project Wizecosm/03 - IMAGES -personnages WizeCosm` (export 1640×2360, fichier `Irisio.png`), copié dans le vault le 2026-12-15.

@@ -1,6 +1,6 @@
 > **Provenance migration Evernote** — la fiche native était vide ; contenu repris de « 07 - Migration EVERNOTE/03 - Les Personnages/Fiche personnage - Ydris.md » le 2026-12-10. À recouper avec la source avant validation.
 
-![[IMG_5434.png]]
+![[05 - Assets/Portraits/Ydris.jpg]]
 
 Membre du MLC en duo avec Bhaus, Sar Elf du Chateau d'Helboug il est élevé parmi la monarchie. Il n'est ni noble ni de sang royale, mais il a été recueilli par une famille de noble lorsqu'il est venu étudier dans le palais. De base ses parents sont de simple travailleurs du Cosm du 5 ème autour du palais. Ydris montrait très jeune de l'ambition et ne souhaitait pas reproduire le schéma se ses parents. Dans sa jeunesse il développa son Cosm avec ses parents biologiques très habiles  avec leur Cosm car ils le manipulaient au quotidien lors de leur travail journalier. c'est ainsi qu'a l'âge de 7 ans Ydris avait déja une très bonne dextérité de la matérialisation du Cosm.
 
@@ -29,3 +29,9 @@ Ydris représente la fougue du duo tandis que Bhaus est plus le calme incarné. 
 
 - Duo SAR Elf n°1 avec [[Bhaus]], responsables de l'Aldisil.
 - Accueille [[Öko]] à Glothäm (voir `04 - Arcs/02 - Phase 2/`).
+
+
+## Portrait (archive NAS)
+
+
+Le portrait le/la représente ainsi : Figure encapuchonnée à voile sombre tenant un long bâton orné, fond en damier flou. (dessin annoté du nom du personnage dans l'image). Source : NAS `1 - Main/02 - Project Wizecosm/03 - IMAGES -personnages WizeCosm` (export 1640×2360, fichier `Ydris.png`), copié dans le vault le 2026-12-15.

@@ -5,6 +5,8 @@ statut: à compléter (placeholder Plénitude)
 
 # Hapotschy
 
+![[05 - Assets/Portraits/Hapotschy.jpg]]
+
 > ⚠️ Fiche placeholder (dossier Plénitude) : aucun contenu rédigé à ce jour.
 > Graphie voisine de l'« anneau d'Hapotshy » (fiche Pietro) — identité à confirmer.
 
@@ -35,3 +37,9 @@ statut: à compléter (placeholder Plénitude)
 
 - Statut définitif (CANON / PROPOSITION / CONFLIT) à trancher.
 - Wikilinks à recâbler vers la nouvelle architecture.
+
+
+## Portrait (archive NAS)
+
+
+Le portrait le/la représente ainsi : Attention : le portrait ne représente pas une personne mais un sigil/entité démoniaque ailée entourée de petites créatures flottantes. (dessin annoté du nom du personnage dans l'image). Source : NAS `1 - Main/02 - Project Wizecosm/03 - IMAGES -personnages WizeCosm` (export 1640×2360, fichier `Hapotschy.png`), copié dans le vault le 2026-12-15.

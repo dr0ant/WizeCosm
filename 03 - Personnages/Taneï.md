@@ -5,6 +5,8 @@ statut: à compléter (aucun contenu rédigé à ce jour)
 
 # Taneï
 
+![[05 - Assets/Portraits/Taneï.jpg]]
+
 > ⚠️ Fiche placeholder : créée sans contenu canonique rédigé à ce jour. À compléter depuis les notes sources (Evernote 07 / Univers) avant toute canonisation.
 
 ---
@@ -35,3 +37,9 @@ statut: à compléter (aucun contenu rédigé à ce jour)
 
 - Statut définitif (CANON / PROPOSITION / CONFLIT) à trancher.
 - Wikilinks à recâbler vers la nouvelle architecture.
+
+
+## Portrait (archive NAS)
+
+
+Le portrait le/la représente ainsi : Jeune homme en manteau clair entouré de six épées flottantes. (dessin annoté du nom du personnage dans l'image). Source : NAS `1 - Main/02 - Project Wizecosm/03 - IMAGES -personnages WizeCosm` (export 1640×2360, fichier `Tanei.png`), copié dans le vault le 2026-12-15.

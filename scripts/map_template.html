@@ -5,13 +5,17 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Carte du monde de WizeCosm — Globe & carte interactive</title>
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;800&family=Alegreya:ital,wght@0,400;0,500;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="icon" href="../assets/logo-mark.png">
 <style>
   :root{--ink:#16283f;--sea:#14507a;--gold:#b5893c;--paper:#f7f3ea;--dark:#0d1526}
   *{box-sizing:border-box}
-  body{margin:0;font-family:Georgia,'Iowan Old Style',Palatino,serif;background:var(--paper);color:#1c2733}
+  body{margin:0;font-family:'Alegreya',Georgia,'Iowan Old Style',Palatino,serif;background:var(--paper);color:#1c2733}
   header.site{background:var(--dark);color:#f3ead8;padding:.7em 1em;display:flex;flex-wrap:wrap;gap:1em;align-items:center;position:sticky;top:0;z-index:1200}
   header.site a{color:#f3ead8;text-decoration:none;font-family:system-ui,sans-serif;font-size:.92em}
-  header.site .brand{font-family:Georgia,serif;font-size:1.25em;color:#e8c87a;letter-spacing:.04em}
+  header.site .brand{font-family:'Cinzel',Georgia,serif;font-weight:800;font-size:1.25em;color:#e8c87a;letter-spacing:.08em;display:flex;align-items:center;gap:.5em}
+  header.site .brand img{height:42px;width:42px;border-radius:50%;border:2px solid var(--gold);box-shadow:0 0 10px rgba(232,200,122,.45)}
   header.site nav{display:flex;gap:1em;flex-wrap:wrap}
   header.site a:hover{color:#e8c87a}
   .toolbar{display:flex;flex-wrap:wrap;gap:.6em;align-items:center;padding:.7em 1em;background:#fffdf6;border-bottom:1px solid #e3d9c3;font-family:system-ui,sans-serif;font-size:.9em}
@@ -24,7 +28,7 @@
   #map{display:none;background:#0d2c47}
   .leaflet-container{background:#0d2c47}
   aside{width:340px;flex:0 0 340px;overflow-y:auto;padding:1em 1.1em;background:#fffdf6;border-left:1px solid #e3d9c3;height:calc(100vh - 150px)}
-  aside h2{margin:.1em 0 .4em;font-size:1.35em;color:var(--ink)}
+  aside h2{margin:.1em 0 .4em;font-size:1.35em;color:var(--ink);font-family:'Cinzel',Georgia,serif;letter-spacing:.03em}
   .badge{display:inline-block;font-family:system-ui,sans-serif;font-size:.72em;letter-spacing:.06em;text-transform:uppercase;background:var(--sea);color:#fff;border-radius:4px;padding:.15em .5em;margin-bottom:.5em}
   .badge.yame{background:#8a6d2b}.badge.game{background:#2b6ea8}.badge.neutre{background:#6b7280}
   aside dl{display:grid;grid-template-columns:auto 1fr;gap:.25em .8em;font-size:.94em}
@@ -41,7 +45,7 @@
 </head>
 <body>
 <header class="site">
-  <a class="brand" href="../">WizeCosm</a>
+  <a class="brand" href="../"><img src="../assets/logo-mark.png" alt="">WIZECOSM</a>
   <nav>
     <a href="../00%20-%20Univers/00%20-%20Univers%20HOME.html">Univers</a>
     <a href="../01%20-%20G%C3%A9ographie/01%20-%20G%C3%A9ographie%20HOME.html">Géographie</a>
