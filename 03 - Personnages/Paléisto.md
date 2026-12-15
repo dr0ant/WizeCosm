@@ -74,4 +74,4 @@ Il rentrera notamment dans l'organisation Plenitude rongé par le cosms noir et 
 ## Portrait (archive NAS)
 
 
-Le portrait le/la représente ainsi : Figure encapuchonnée en robe cérémonielle portant un grand médaillon circulaire, un crâne à ses pieds et de petites créatures autour d'elle. (dessin annoté du nom du personnage dans l'image). Source : NAS `1 - Main/02 - Project Wizecosm/03 - IMAGES -personnages WizeCosm` (export 1640×2360, fichier `Paléisto.PNG`), copié dans le vault le 2026-12-15.
+Le portrait le représente ainsi : figure aux cheveux au vent en robe cérémonielle marquée du grand cercle/sigil, un crâne dans la main levée, un bâton orné dans l'autre, une créature cornue/dragon derrière lui (dessin annoté « Paléisto » en bas de l'image). Source : portrait de la série exportée 1640×2360 (copie vault `05 - Assets/Migration Evernote/IMG_8425.jpg`, issue de l'import Evernote du dossier NAS `03 - IMAGES -personnages WizeCosm`) — remplace le 2026-12-15 l'ancien croquis carré `Paléisto.PNG` (2872×2872, même fichier présent aux quatre coins du dossier NAS), jugé hors-série.
