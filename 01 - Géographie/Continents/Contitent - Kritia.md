@@ -1,0 +1,3 @@
+> **Provenance migration Evernote** — note importée depuis « 07 - Migration EVERNOTE/05 - La Map & Le monde (Géo)/Continents/Contitent - Kritia.md » le 2026-12-10. Contenu non promu automatiquement au canon ; à recouper avec la source et à arbitrer.
+
+Le continent de Kritia est un grand desert de sable roux. Ses habitants se concentrent principalement autour des grands Oasis. Par ce que la vie dans le desert est rude, les ressources des Oasis sont très prisées, c’est la raison principale qui explique la grand instabilité politique du continent. De faite les légendes racontent que le sable est devenu roux a cause du sang versés par les guerriers qui s’y sont battus.

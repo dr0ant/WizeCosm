@@ -1,3 +1,5 @@
+> ⚠️ **Synthèse secondaire non canonique (signalé le 2026-12-15).** Résumé dérivé utile comme index, mais : affirme l'héritage caché de Paléisto/Öko sans ancrage dans les Arcs lus, définit Plénitude comme un « état » (les notes Univers en font une organisation), et se contredit sur le départ du trio (Hank part seul à Koma dans les textes d'Arc 1 ; Jeanne/Öko/Taneï restent à Fray).
+
 # WizeCosm — Arcs Summary
 
 ## 1. Story Overview

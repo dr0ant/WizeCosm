@@ -1,8 +1,10 @@
+> ⚠️ **Conflits documentés (2026-12-15)** : démographie 50/35/13 % incompatible avec les effectifs des fiches races (Sar-Elfs ≈500 000, Elfs de l'arbre ≈200 000) ; nations Helron/Kraine/L'Azizia absentes ici. Voir [[L'Aldisil]].
+
 ### **Description générale**
 L’**Aldisil** est un vaste continent dominé par la culture de la [[Faction Gamé]].  
 Les races principales qui y vivent sont :  
 - [[Les Sar-Elfs]] : 50 %  
-- [[Les Elfs de l’arbre]] : 35 %  
+- [[Les Elfs de l'arbre]] : 35 %  
 - [[Les Fustilisiens]] : 13 %  
 - Autres races : 2 %
 
@@ -11,7 +13,7 @@ Le cœur du continent est la cité d’**[[Helboug]]**, centre politique, spirit
 ---
 
 ### **Géographie**
-- **[[Nymëas]]** : vaste forêt et territoire principal des **[[Les Elfs de l’arbre]]**, considérée comme un sanctuaire naturel du Cosm.  
+- **[[Nymëas]]** : vaste forêt et territoire principal des **[[Les Elfs de l'arbre]]**, considérée comme un sanctuaire naturel du Cosm.  
 - **[[L’Aimé]]** : lac sacré à l’origine de la civilisation elfique, théâtre de nombreux conflits religieux et territoriaux entre les différentes nations d’Aldisil.  
 
 Le continent est à la fois montagneux et verdoyant, traversé par un réseau de flux cosmiques naturels. Chaque région possède une fonction symbolique dans la culture Gamé : l’étude, la méditation, la création ou la préservation.
@@ -21,7 +23,7 @@ Le continent est à la fois montagneux et verdoyant, traversé par un réseau de
 ### **Politique**
 L’arrivée du [[Le Cosm]] a façonné la politique d’Aldisil et accentué les différences philosophiques entre les peuples elfiques.  
 
-- Les **[[Les Elfs de l’arbre]]** ont choisi de conserver un mode de vie pacifique et fusionnel avec la nature.  
+- Les **[[Les Elfs de l'arbre]]** ont choisi de conserver un mode de vie pacifique et fusionnel avec la nature.  
 - Les **[[Les Sar-Elfs]]**, plus ambitieux, ont fondé des cités monumentales et cherché à étendre leur influence à travers tout le continent.  
 
 Cette vision expansionniste a mené à d’anciens conflits avec les Elfs de l’arbre, stoppés seulement grâce à l’intervention des **[[Les Fustilisiens]]**, favorables à une politique d’équilibre. La [[Faction Gamé]] a ensuite structuré le continent en une union stable, centrée sur l’harmonie du Cosm.
@@ -43,7 +45,7 @@ L’économie d’Aldisil, et plus largement de la [[Faction Gamé]], repose sur
 Ce traité confère à chaque nation Gamé la souveraineté sur les routes maritimes qu’elle découvre ou exploite la première, forgeant une politique commerciale reposant sur la domination navale.
 
 - **[[Les Sar-Elfs]]** : contrôlent les **portails de Cosm**, clés de la logistique intercontinentale, qu’ils font payer très cher.  
-- **[[Les Elfs de l’arbre]]** : exportent du **bois de Kraine**, une ressource rare et précieuse, prisée jusque dans les territoires Yamés.  
+- **[[Les Elfs de l'arbre]]** : exportent du **bois de Kraine**, une ressource rare et précieuse, prisée jusque dans les territoires Yamés.  
 - **[[00 - Univers/Les Races/Les Phoséidiens|Les Phoséidiens]]** de Ktana : vendent leurs ressources abyssales, mais surtout leurs compétences navales et magiques.  
 
 #### Ressources naturelles
@@ -65,7 +67,7 @@ Cette compétence détermine le statut social, la richesse et le pouvoir de chaq
 - Les castes intermédiaires produisent de l’énergie cosmique pour alimenter la société supérieure, participant ainsi à la hiérarchie énergétique.  
 - Dans les régions périphériques, notamment vers **[[Helron]]** et **[[Kraine]]**, la relation au Cosm est plus libre et moins administrative.
 
-#### Les [[Les Elfs de l’arbre]]
+#### Les [[Les Elfs de l'arbre]]
 - Société horizontale gouvernée par la sagesse de l’**arbre ancestral**.  
 - Après leur alliance avec les **[[Les Fustilisiens]]**, leur conception du Cosm a évolué : il est désormais perçu comme essence vitale du monde, non comme outil de pouvoir.  
 - Leur objectif est de nourrir et étendre la vie naturelle, plutôt que de dominer.

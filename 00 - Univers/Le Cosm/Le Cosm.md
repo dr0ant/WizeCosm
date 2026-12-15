@@ -1,5 +1,5 @@
 
-La planète [[WizeCosm]] ne possédait à l’origine aucune trace de [[Cosm]].  
+La planète [[WizeCosm]] ne possédait à l’origine aucune trace de [[Le Cosm]].  
 Ce fut après la pluie de météorites et l’apparition des [[Les Grands Cataclysmes]] — des Titans nés de matière de Cosm brute — que la planète connut sa première résonance avec cette énergie. Les êtres vivants, exposés à ces forces colossales, commencèrent lentement à la synthétiser en eux-mêmes.
 
 Deux formes distinctes de synthèse émergèrent.  

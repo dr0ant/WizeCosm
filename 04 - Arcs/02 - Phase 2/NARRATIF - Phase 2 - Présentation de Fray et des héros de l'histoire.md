@@ -1,3 +1,5 @@
+> ⚠️ **Version source/outline (2026-12-15)** — la version de lecture canonique est [[Phase 2 - Mia]]. Conserver cette version pour ses beats uniques ; divergences listées dans l'index des Arcs.
+
 ![[IMG_0057.png]]
 
 Après une ellipse de 15 ans, nous retrouvons  [[Hank]] et ses deux fils [[Taneï]] et [[Öko]] qui travaillent à la forge.

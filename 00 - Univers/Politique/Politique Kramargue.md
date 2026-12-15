@@ -1,3 +1,5 @@
+> ⚠️ **Conflit documenté (2026-12-15)** : cette fiche attribue Rariss aux Nains et Cristal aux Orcs, inversé par rapport à [[La Kramargue]] (Cristal = nains, Rariss = orcs) et aux fiches [[Les Nains]]/[[Les Orcs]]. À arbitrer.
+
 ### **Description générale**
 La **[[La Kramargue]]** est un continent montagneux aux reliefs spectaculaires et aux hivers particulièrement rigoureux. Les températures extrêmes gèlent les lacs, tandis que la faune devient plus agressive à mesure que le froid s’installe.  
 
@@ -28,8 +30,8 @@ Les nations de **[[Cristal]]** et de **[[Rariss]]** sont unies par un accord sé
 - Codécision sur les questions économiques, militaires et religieuses.  
 
 #### Relations extérieures
-- **Avec [[L’Aldisil]]** : L’échec de la conquête d’[[Rariss]] par les **Sar-Elfs** a laissé une rancune tenace chez les **Nains**, marquant durablement les relations diplomatiques.  
-- **Avec [[L’Amarthie]]** : Les **Hommes** de **[[La Kritia]]** ont mené plusieurs raids sur les cités naines, poussant à la construction de fortifications massives. En revanche, ceux de l’est entretiennent des relations commerciales stables avec **Les Orcs** et **Les Nains**.  
+- **Avec [[L'Aldisil]]** : L’échec de la conquête d’[[Rariss]] par les **Sar-Elfs** a laissé une rancune tenace chez les **Nains**, marquant durablement les relations diplomatiques.  
+- **Avec [[L'Amarthie]]** : Les **Hommes** de **[[La Kritia]]** ont mené plusieurs raids sur les cités naines, poussant à la construction de fortifications massives. En revanche, ceux de l’est entretiennent des relations commerciales stables avec **Les Orcs** et **Les Nains**.  
 - **Avec la [[Faction Yamé]]** : Alliée de longue date, la Kramargue joue un rôle économique et militaire essentiel dans son équilibre global.
 
 ---

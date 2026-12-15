@@ -1,8 +1,8 @@
 ### **1. Informations générales**
 - Nom de la civilisation : **Les Sar-Elfs**, appelés aussi *Elfs Nobles*.  
-- Population totale : Environ 500 000 individus, résidant principalement sur le continent de [[L’Aldisil]].  
+- Population totale : Environ 500 000 individus, résidant principalement sur le continent de [[L'Aldisil]].  
 - Localisation géographique :  
-  - **Continent** : [[L’Aldisil]], aux climats tempérés mêlant forêts, plaines et régions lumineuses.  
+  - **Continent** : [[L'Aldisil]], aux climats tempérés mêlant forêts, plaines et régions lumineuses.  
 - Capitale :  
   - **[[Helboug]]** : Cité monumentale surnommée *Le Palais*, incarnation du pouvoir, du savoir et de la culture Sar-Elf.  
   - **Rôle** : Siège politique, spirituel et artistique de la [[Faction Gamé]].  
@@ -31,7 +31,7 @@
 - **Monnaie** : Pièces d’or et cristaux de Cosm servant de réserve économique et d’offrandes religieuses.  
 - **Commerce** :  
   - Étroitement lié à la [[Faction Gamé]], exportant reliques et objets de prestige vers les autres nations Gamées.  
-  - Relations économiques privilégiées avec [[Les Phoséidiens]] et [[Les Elfs de l’arbre]].  
+  - Relations économiques privilégiées avec [[Les Phoséidiens]] et [[Les Elfs de l'arbre]].  
 - **Travail** :  
   - Artisans-magiciens, prêtres, érudits, scribes et chevaliers mages composent les classes dominantes.  
   - Les tâches manuelles sont souvent confiées aux serviteurs ou partenaires extérieurs.  
@@ -67,12 +67,12 @@
 
 ### **6. Relations extérieures**
 - **Alliés** :  
-  - Les autres peuples Gamés de la [[Faction Gamé]], dont les [[Les Phoséidiens]] de [[Les Abysses de Ktana]] et les [[Les Elfs de l’arbre]].  
+  - Les autres peuples Gamés de la [[Faction Gamé]], dont les [[Les Phoséidiens]] de [[Les Abysses de Ktana]] et les [[Les Elfs de l'arbre]].  
 - **Ennemis** :  
-  - Jadis adversaires des [[Les Elfs de l’arbre]] et des [[Les Fustilisiens]], désormais réconciliés.  
+  - Jadis adversaires des [[Les Elfs de l'arbre]] et des [[Les Fustilisiens]], désormais réconciliés.  
   - Rivaux constants des races Yamé, notamment [[Les Hommes]] et [[Les Nains]].  
 - **Neutralité ou expansion** : Peu isolationnistes. Favorables aux alliances sélectives mais toujours en quête d’expansion par le savoir ou la diplomatie.  
-- **Colonisation** : Ont historiquement tenté d’étendre leur influence sur [[La Kramargue]] et [[L’Amarthie]], échec resté douloureux.
+- **Colonisation** : Ont historiquement tenté d’étendre leur influence sur [[La Kramargue]] et [[L'Amarthie]], échec resté douloureux.
 
 ---
 
@@ -103,7 +103,7 @@
   - Descendants directs des premiers Elfs, ils se sont développés en symbiose avec le [[Le Cosm]] peu après son apparition.  
 - **Événements marquants** :  
   - Fondation d’[[Helboug]] et élévation du Palais Central.  
-  - Siècles de conflit avec les Elfs de l’Arbre pour la maîtrise spirituelle d’[[L’Aldisil]].  
+  - Siècles de conflit avec les Elfs de l’Arbre pour la maîtrise spirituelle d’[[L'Aldisil]].  
   - Signature du **Traité d’Aldisil**, unifiant symboliquement les peuples Elfiques.  
 - **Figures légendaires** :  
   - **Roi Ael’Thoran**, l’unificateur, bâtisseur et père fondateur du culte du Cosm.  

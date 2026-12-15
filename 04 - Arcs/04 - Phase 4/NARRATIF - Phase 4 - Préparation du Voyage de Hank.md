@@ -1,3 +1,5 @@
+> ⚠️ **Version source/outline (2026-12-15)** — la version de lecture canonique est [[Phase 4 - L'équipage]]. Conserver cette version pour ses beats uniques ; divergences listées dans l'index des Arcs.
+
 Le projet de [[Hank]] pour la mission occupait tout son esprit. La traversée entre [[L'Amarthie]] et [[L'Aldisil]] prenait en temps normal 1 semaine mais avec l'agitation actuelle la cette dernière était impossible. Il faudrait donc prévoir un navire capable d'effectuer ce trajet en plus d'un équipage pour le manœuvrer.
 
 Pour la création de ce navire l'ordre Yamé avait attribué la gestion du port abandonné de [[Koma]] à la mission. Cet ancien port, assez isolé préserverait la discrétion de la mission.

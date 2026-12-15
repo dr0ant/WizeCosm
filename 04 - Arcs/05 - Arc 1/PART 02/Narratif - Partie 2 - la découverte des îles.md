@@ -1,3 +1,5 @@
+> ⚠️ **Version source/outline (2026-12-15)** — la version de lecture canonique est [[Partie 2 - la découverte des îles]]. Conserver cette version pour ses beats uniques ; divergences listées dans l'index des Arcs.
+
 Le navire réussit à accoster sur une plage de galets noirs. Face à eux se dressait une grande falaise au bout de la plage.
 
 deux possibilités s’offraient a eux : soit ils pouvaient escalader cette falaise soit faire un tour beaucoup plus long en prenant la direction du Nord. [[Seguy]] annonça que dans tous les cas la zone devrait être cartographié et que par conséquent ils devraient couvrir toutes les zones. L’équipage se découpa alors en deux groupes.[[Hank]] commença a escalader la falaise et Seguy embarqua [[Atriak]] et les marins vers le Nord. 

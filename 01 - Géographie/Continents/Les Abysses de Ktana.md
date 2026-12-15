@@ -4,7 +4,7 @@ Les Abysses de Ktana, situés au nord des Abysses de N’yla ([[Les Abysses de N
 ---
 
 ### **2. Géographie**
-Les Abysses de Ktana, tout comme celles de N’yla, sont situées entre [[L'Amarthie]] et [[L’Aldisil]], mais au nord, contrairement à N’yla située plus au sud. [[La Kritia]] se trouve également à proximité.  
+Les Abysses de Ktana, tout comme celles de N’yla, sont situées entre [[L'Amarthie]] et [[L'Aldisil]], mais au nord, contrairement à N’yla située plus au sud. [[La Kritia]] se trouve également à proximité.  
 
 Les cavités des Abysses de Ktana sont lisses et sculptées naturellement par l’érosion magique de l’eau sur la roche, donnant naissance à des paysages arrondis et harmonieusement façonnés. On y trouve une végétation aquatique luxuriante, notamment dans une zone sacrée appelée **La Canopée**, un gigantesque arbre subaquatique abritant de nombreuses espèces rares.  
 
@@ -73,7 +73,7 @@ Les désaccords se règlent par des appels au Cosm, souvent à travers des duels
 ### **10. Relations avec les Autres Continents**
 Ktana entretient des relations prudentes et stratégiques avec les autres continents.  
 
-Sa proximité culturelle et spirituelle avec [[L’Aldisil]] favorise les échanges de savoirs magiques et de ressources.  
+Sa proximité culturelle et spirituelle avec [[L'Aldisil]] favorise les échanges de savoirs magiques et de ressources.  
 En revanche, les relations avec [[Les Abysses de N'yla]], bastion de la [[Faction Yamé]], demeurent tendues, marquées par une rivalité ancienne et des escarmouches occultes.  
 
 Leur expertise en **magie naturelle** attire l’intérêt d’autres civilisations, certaines cherchant à commercer, d’autres à apprendre.  

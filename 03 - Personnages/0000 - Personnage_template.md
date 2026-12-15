@@ -1,28 +1,42 @@
+---
+type: personnage
+statut: template
+---
 # [[Nom du Personnage]]
 
 ![[image.png]]
 
+> Règles du template (2026-12, réorganisation) :
+> - **Race/Peuple**, **Faction/orientation (Yamé/Gamé)** et **Affiliation(s)** sont trois champs distincts : ne jamais mettre une faction dans « Race ».
+> - Valeurs en texte libre (âges, descriptions) : wikilinker uniquement les notes qui existent déjà dans le vault.
+> - Tout fait inventé ou déduit va dans « Points à arbitrer », jamais dans le tableau d'information.
+> - Relations Importantes : chaque ligne doit avoir sa ligne miroir dans la fiche liée.
+
 ## 📝 Informations de base
 
-| Statut | Valeur |
-|--------|--------|
-| **Race** | [[Nom de la race]] |
-| **Affiliation** | [[Nom de l'organisation]] |
-| **Âge actuel** | [[Âge]] |
-| **Âge au début** | [[Âge de début]] |
-| **Arme(s) principale(s)** | [[Nom des armes]] |
-| **Style de combat** | [[Style de combat]] |
-| **Statut de Cosmer** | [[Présence/Non-présence]] |
+| Champ | Valeur |
+|---|---|
+| **Race / Peuple** |  |
+| **Faction / orientation** | Yamé / Gamé / neutre |
+| **Affiliation(s)** (+ dates relatives) |  |
+| **Statut** | vivant / mort / réincarné / inconnu |
+| **Alias / Titres** |  |
+| **Âge au début** | (texte libre, ex. « 15 ans » — ne pas wikilinker) |
+| **Âge actuel** | (texte libre ou « non précisé ») |
+| **Arme(s) principale(s)** |  |
+| **Style de combat / Magie** |  |
+| **Statut de Cosmer** | Cosmer / aspirant / non-Cosmer / ex-Cosmer |
+| **État du canon** | confirmé / à arbitrer / OLD (ne pas promouvoir les passages OLD) |
 
 ---
 
 ## 🌍 Origines
 
-- **Naissance :** [[Lieu de naissance]]
-- **Enfance :** [[Description de l'enfance]]
-- **Éducation :** [[Formation et apprentissage]]
-- **Famille :** [[Parents/Siblings]]
-- **Continent(s) d'origine :** [[Continents]]
+- **Naissance :**
+- **Enfance :**
+- **Éducation :**
+- **Famille :**
+- **Continent(s) d'origine :**
 
 ---
 
@@ -30,70 +44,50 @@
 
 ### 📜 Début
 
-[[Description du début de la carrière, arrivée dans l'organisation, premiers événements importants]]
-
 ### 🏆 Moments clés
 
-- [[Premier événement important]]
-- [[Deuxième événement important]]
-- [[Troisième événement important]]
-
 ### 🎯 Objectifs / Réalisations
-
-[[Objectifs principaux, réalisations importantes, contributions]]
 
 ---
 
 ## 🧭 Compétences & Talents
 
-- [[Compétence 1]]
-- [[Compétence 2]]
-- [[Compétence 3]]
-
-### 🎒 Équipement notables
-
-- [[Équipement 1]]
-- [[Équipement 2]]
+### 🎒 Équipement notable
 
 ---
 
 ## 🤝 Relations Importantes
 
-| Nom | Relation | Description |
-|------|----------|-------------|
-| [[Personnage 1]] | [[Type de relation]] | [[Description de la relation]] |
-| [[Personnage 2]] | [[Type de relation]] | [[Description de la relation]] |
+| Nom | Relation | Description (avec source) |
+|---|---|---|
+| [[Personnage lié]] |  |  |
 
 ---
 
 ## 🗺️ Missions & Aventures
 
-### [[Mission/Projet 1]]
-- **Description :** [[Description de la mission]]
-- **Résultat :** [[Résultat]]
-
-### [[Mission/Projet 2]]
-- **Description :** [[Description de la mission]]
-- **Résultat :** [[Résultat]]
-
 ---
 
 ## 💬 Citations / Pensées
 
-> "[Citation représentative du personnage]"
+> « »
 
 ---
 
-## 📜 Contexte / Backstory
+## 📜 Backstory — texte original
 
-[[Détails sur le contexte, événements liés, lore spécifique]]
-
----
-
-## 🏷️ Notes
-
-[[Notes supplémentaires, faits intéressants, anecdotes]]
+(Conserver le texte d'origine tel quel, hors passages explicitement marqués OLD.)
 
 ---
 
-**Dernière mise à jour :** 2026-03
+## ⚠️ Points à arbitrer
+
+- (Conflits entre notes, avec citations des deux côtés.)
+
+---
+
+## 🏷️ Notes / Sources
+
+- Sources : chemins des notes d'origine.
+
+**Dernière mise à jour :** 2026-12

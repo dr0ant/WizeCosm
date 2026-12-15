@@ -1,3 +1,5 @@
+> ⚠️ **Compilation de synthèse non canonique (signalé le 2026-12-15).** Ce fichier invente et contredit de nombreux faits des notes `00 - Univers/` et `01 - Géographie/` (capitales, factions « Kramé », objets/monstres absents du canon domaine, Helboug en Kritia…). Ne pas l'utiliser comme source sans vérification ligne à ligne ; source canonique = les notes par domaine.
+
 # WizeCosm - Encyclopédie du Monde
 
 > **Monde de fantasy** développé pour WizeCosm, un jeu de rôle et un projet de développement indie.

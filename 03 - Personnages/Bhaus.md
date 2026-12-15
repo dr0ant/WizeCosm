@@ -1,4 +1,27 @@
+---
+type: personnage
+statut: fiche canonique — points à arbitrer en fin de fiche
+---
+
+# Bhaus
+
 ![[IMG_0296.png]]
+
+## 📝 Informations de base
+
+| Champ | Valeur |
+|---|---|
+| Race / Peuple | Non précisée dans la fiche originale (« Yamé » y désigne l'orientation/camp, pas une race prouvée) |
+| Faction / orientation | Yamé |
+| Affiliation(s) | Cosmer (adoubé par Alix le Cosmer I) ; Main Land Cosm (MLC), membre depuis 15 ans au « présent » du récit |
+| Arme(s) principale(s) | Épée Tella (origine à arbitrer, voir ci-dessous) |
+| Style de combat | Épée (formé par les Moines de la montagne, spiritualité) |
+| Âges clés (texte) | 15 ans : décide de devenir Cosmer, entraînement contre les Orcs à Garock/Garok en Kramargue ; 17 ans : tournoi remporté contre des Orcs ; 27 ans : « meilleur épéiste Yamé du monde » ; 30 ans : création du MLC et du nouveau Tournoi après le retour de la paix |
+| Âge actuel (calculé) | ≈ 45 ans (30 ans à la création du MLC + 15 ans de MLC) — à arbitrer (la reformulation 2026-04 indique « 30+ ans ») |
+| Origines | Montagnes de Köma ; parents originaires de Kritia ; Moines de la montagne |
+| Relations clés | [[Ydris]] (duo SAR Elf, responsables de l'Aldisil) ; [[Hank]] (ami proche) ; épouse Elf de l'arbre (non nommée) ; fils [[Shan]] (10 ans dans le récit) |
+
+## 📜 Backstory — texte original (conservé tel quel)
 
 Membre du MLC en duo avec Ydris, Bhaus a grandi dans les montagnes de Köma.
 
@@ -37,3 +60,17 @@ A 30 ans, après la retour de la Paix il participa à la Réorganisation des Cos
 Aujourd'hui membre du MLC depuis 15 ans il fait équipe avec son duo SAR Elf Ydris, ensemble ils sont responsables du territoire D'aldisil. Bhaus est désormais marié à une Elf de l'arbre (au plus grand désespoir de son accolite Sar elf). Et à un fils de 10 ans : shan.
 
 ![[05 - Assets/Snapshot.png]]
+
+## ⚠️ Points à arbitrer (conflits documentés, non tranchés ici)
+
+- Tella : « mente religieuse géante » dans le passage barré OLD de la fiche originale, contre « araignée millénaire altérée par le Cosm » dans le texte courant — la reformulation 2026-04 a promu l'OLD en canon, à tort.
+- Épée Tella : forgée par les Elfs de l'arbre (OLD) contre offerte par Hank (texte courant) — à arbitrer.
+- Âge actuel : ≈45 ans calculé depuis le texte, contre « 30+ ans » dans la reformulation 2026-04.
+- Garock (cette fiche) contre Garok (fiche Pietro) pour la cité de Kramargue — graphie à normaliser.
+- Chronologie MLC/Tournoi différente de celle d'Atriak (voir fiche Atriak).
+- Lien Evernote d'origine présent dans le texte original (evernote:///) — lien historique conservé, non fonctionnel hors Evernote.
+
+## 🗃️ Sources
+- Fiche originale ci-dessus.
+- Reformulation templatisée 2026-04 archivée dans `_archive/claude-reformulations-2026-04/` (non canonique : contient des inventions, voir points à arbitrer).
+

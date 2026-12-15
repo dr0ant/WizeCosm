@@ -1,6 +1,26 @@
-![[IMG_8425.jpg]]
+---
+type: personnage
+statut: fiche canonique — points à arbitrer en fin de fiche
+---
 
+# Paléisto
+
+![[IMG_8425.jpg]]
 ![[Paléisto_scheme.pdf]]
+
+## 📝 Informations de base
+
+| Champ | Valeur |
+|---|---|
+| Race / Peuple | Peuple de la grande ville gamé d'Akoray, la barrière polaire (châteaux creusés dans les arbres polaires) — race non nommée dans l'original (la reformulation 2026-04 invente « Humain », non canonisé) |
+| Faction / orientation | GAMÉ |
+| Affiliation(s) | Ex-Cosmer (pierre récupérée en mission de Cosmer) devenu chef des Cosmers Gamés, puis Plénitude |
+| Magie | Téléportation ; pierres d'infinité ; nécromancie / « magie de la vie » (âme imprégnée dans des objets) |
+| Origines | Strate inférieure du culte à Akoray, proche de la classe dirigeante ; meilleur mage du pays à 20 ans ; communauté sous la divinité du feu sacré |
+| Famille | Épouse : princesse humaine du royaume voisin (non nommée), morte avant la Grande guerre Cosmer ; fils caché (non nommé dans cette fiche) |
+| Relations clés | [[Alix.I|Alix le Cosmer I]] (adversaire, bataille finale) |
+
+## 📜 Backstory — texte original (conservé tel quel)
 
 Paléïsto né à Akoray, la barrière polaire dans une grande ville gamé. La vie est assez dure à cause du froid mais la divinité du feu sacré fait vivre la communauté.
 
@@ -37,3 +57,16 @@ La femme de Paléisto mourru juste avant le début de la guerre mais avait mit a
 Dans la suite de l'histoire on apprendra que paléïsto avait perfectionné l'art de la nécromancie et qu'il avait réussi a imprégner son âme dans plusieurs objets et qu'il réussira à se réincarner dans le but de se venger de sa défaite grâce à l'armée des mort du désert de sekmeth.
 
 Il rentrera notamment dans l'organisation Plenitude rongé par le cosms noir et luttant pour se ré-équilibrer constamment ayant bravé la mort il doit désormais acquérir plus de puissance pour enfin pouvoir réssuciter sa femme.
+
+## ⚠️ Points à arbitrer (conflits documentés, non tranchés ici)
+
+- Race : la reformulation 2026-04 indique « Humain », contredit par l'original (ville gamé, épouse « humaine » présentée par contraste).
+- Mort et Glothäm : l'original dit la ville créée « emportant avec elle Paléïsto et Cosmer I » et l'épouse morte avant la guerre ; la reformulation 2026-04 ajoute l'épouse aux emportés — à arbitrer. Graphie Glotham (cette fiche) contre Glothäm (Bhaus, Pietro).
+- SéQUENCE de mort/héritage divergente entre notes Univers (« Origine de Plénitude », « Plot twist ») : pierres en main / artefacts d'âme avant la mort, explosion à Glothäm puis entre-deux, épée du coup fatal face à Taneï — voir 00 - Univers / Plénitude.
+- Pierres : « pierres d'infinité » ici (4 récupérées par les Cosmers Gamés) contre les 6 pierres légendaires liées aux Grands Cataclysmes (notes Univers) — distinction à arbitrer.
+- Graphie Paléisto (titre/fiche) contre Paléïsto (occurrences internes de l'original).
+
+## 🗃️ Sources
+- Fiche originale ci-dessus.
+- Reformulation templatisée 2026-04 archivée dans `_archive/claude-reformulations-2026-04/` (non canonique : contient des inventions, voir points à arbitrer).
+

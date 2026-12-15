@@ -1,4 +1,28 @@
+---
+type: personnage
+statut: fiche canonique — points à arbitrer en fin de fiche
+---
+
+# Toël
+
 ![[IMG_0137.png]]
+
+## 📝 Informations de base
+
+| Champ | Valeur |
+|---|---|
+| Race / Peuple | Elf de l'arbre |
+| Faction / orientation | GAMÉ (armée Gamé, puis Ordre Cosmer, puis MLC) |
+| Affiliation(s) | Main Land Cosm, en duo avec [[Strya]] |
+| Surnom | « le jardinier » |
+| Magie / techniques | Graines chargées/infusées de Cosm (ronces/roses) ; technique « la couronnes d'épines » (protection/attaque) ; graines toxiques ou soporifiques |
+| Arme(s) principale(s) | Bâton-relique de ronce infusée (stockage de graines) |
+| Croyance | Adorateur du dieu de l'arbre |
+| Rôle dans la guerre Cosmer | Ne s'en mêle pas (ressent le déséquilibre du Cosm) ; rejoint ensuite le Tournoi du MLC pour chercher un compromis Yamé/Gamé |
+| Relations clés | [[Strya]] (duo n°2 du MLC, « entièrement Gamé ») |
+
+## 📜 Backstory — texte original (conservé tel quel)
+
 Toël est un Elf de l'arbre membre du MLC en duo avec Strya.
 
 il est appelé "le jardinier", en effet sa culture du jardin fait l'essence de son pouvoir.
@@ -21,3 +45,12 @@ Son duo avec Strya est considéré comme le deuxième duo le plus puissant apres
 Étant un duo entièrement Gamé ils sont souvent des acteurs majeur dans la géopolitique Gamé.
 
 Ils participèrent d'ailleurs l'expédition vers les Îles émergées, et seront à l'origine de l'alliance Y|G contre Plénitude.
+
+## ⚠️ Points à arbitrer (conflits documentés, non tranchés ici)
+
+- Expédition des Îles émergées et alliance Y|G contre Plénitude : affirmées ici, à recouper avec les notes Arcs/Univers (entité « Îles émergées » absente du domaine Univers).
+
+## 🗃️ Sources
+- Fiche originale ci-dessus.
+- Reformulation templatisée 2026-04 archivée dans `_archive/claude-reformulations-2026-04/` (non canonique : contient des inventions, voir points à arbitrer).
+

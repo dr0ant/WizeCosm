@@ -1,4 +1,25 @@
+---
+type: personnage
+statut: fiche canonique — points à arbitrer en fin de fiche
+---
+
+# Öko
+
 ![[IMG_3028.png]]
+
+## 📝 Informations de base
+
+| Champ | Valeur |
+|---|---|
+| Race / Peuple | Non-humain |
+| Faction / orientation | GAMÉ (être fortement doté de magie) |
+| Affiliation(s) | Aspirant Cosmer (« veut devenir Cosmer pour se faire accepter ») — statut à arbitrer, voir ci-dessous |
+| Magie | Invocation en 3 types : pacte de sang/téléportation entre vivants ; invocation d'âmes (objets/corps animés) ; invocation créatrice (énergie vitale) |
+| Arme(s) principale(s) | Fouet et bouclier (en fin d'académie) |
+| Famille | Fils caché de Paléisto (voir arbitrage) ; fils adoptif de [[Hank]] ; frère non nommé |
+| Relations clés | [[Paléisto]] (père présumé) ; [[Hank]] (père adoptif) |
+
+## 📜 Backstory — texte original (conservé tel quel)
 
 personnage attiré vers les ténèbres depuis son enfance, rejeté par les autres toujours quand son frère ou son père n'est pas présent ( pour sa couleur de peau ou ses différences ), cauchemar prémonitoires du futur lointain," running gag" dans le noir toujours à écouter sans qu'on le sache.
 
@@ -109,3 +130,15 @@ Cosmer 20 - emprise des tenèbres
 - molactos le squelette de ténébre
 - Léviathan souverain de l'ombre
 - #Invocation créatrice : l'ombre du phénix
+
+## ⚠️ Points à arbitrer (conflits documentés, non tranchés ici)
+
+- Statut de Cosmer : aspirant dans l'introduction (« veut devenir Cosmer ») contre « Cosmer 20+ » dans l'évolution — la reformulation 2026-04 tranche « Cosmer » sans source nouvelle.
+- Fils caché de Paléisto : affirmé ici, jamais explicité côté Paléisto (fils caché non nommé, mère princesse humaine — tension avec « non-humain »).
+- Première invocation tuée par « un mage espions GAMÉ » alors qu'Öko est GAMÉ : ennemi interne non expliqué, conservé tel quel.
+- Personnalité : section d'origine en gabarit non rempli (« fezdsq / dzsq ») conservée dans le texte original.
+
+## 🗃️ Sources
+- Fiche originale ci-dessus.
+- Reformulation templatisée 2026-04 archivée dans `_archive/claude-reformulations-2026-04/` (non canonique : contient des inventions, voir points à arbitrer).
+

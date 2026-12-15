@@ -1,8 +1,8 @@
 ### **1. Informations générales**
 - Nom de la civilisation : **Elfs de l’Arbre**, aussi appelés *Fils de la Forêt*.  
-- Population totale : Environ 200 000 individus, répartis dans les forêts de [[L’Aldisil]].  
+- Population totale : Environ 200 000 individus, répartis dans les forêts de [[L'Aldisil]].  
 - Localisation géographique :  
-  - Forêts denses et tissées de Cosm, situées principalement dans [[L’Aldisil]].  
+  - Forêts denses et tissées de Cosm, situées principalement dans [[L'Aldisil]].  
   - Climat tempéré à humide, marqué par des pluies fréquentes et une végétation millénaire.  
 - Capitale :  
   - **Nom** : [[Nymëas]]  
@@ -86,7 +86,7 @@
 ---
 
 ### **9. Histoire**
-- Origines : Habitants natifs des forêts d’[[L’Aldisil]], restés fidèles à la terre après la Grande Scission avec les **[[Les Sar-Elfs]]**.  
+- Origines : Habitants natifs des forêts d’[[L'Aldisil]], restés fidèles à la terre après la Grande Scission avec les **[[Les Sar-Elfs]]**.  
 - Événements marquants :  
   - La séparation d’avec les cités Sar-Elfiques et la fondation de [[Nymëas]].  
   - Les alliances avec les Fustilisiens pour défendre les forêts contre les puissances d’Helboug.  

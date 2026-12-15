@@ -1,3 +1,5 @@
+> ⚠️ **Version source/outline (2026-12-15)** — la version de lecture canonique est [[Phase 1 - les Séquelles de la guerre]]. Conserver cette version pour ses beats uniques ; divergences listées dans l'index des Arcs.
+
 ![[420107485_430740699308876_4032685609689609798_n.jpg]]
 
 Dans une soirée de pleine lune orageuse, un guerrier muni de deux grandes haches traverse un chemin boueux pour rentrer chez lui. [[CRP1S0]]

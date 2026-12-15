@@ -1,2 +1,4 @@
-.obsidian
-.trash
+.obsidian/
+.trash/
+.DS_Store
+site/

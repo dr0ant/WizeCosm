@@ -34,7 +34,7 @@
   - Échanges directs et troc dominant dans les échanges intertribaux.  
 - **Commerce** :  
   - Relations solides avec les [[Les Nains]] : cuir et bétail contre outils et métal.  
-  - Échanges saisonniers avec [[Les Hommes]] de [[L’Amarthie]] et [[Les Phoséidiens]] de la [[Faction Yamé]].  
+  - Échanges saisonniers avec [[Les Hommes]] de [[L'Amarthie]] et [[Les Phoséidiens]] de la [[Faction Yamé]].  
   - Les montures orcs, dressées pour la guerre ou le transport, sont reconnues dans tout le monde Yamé.  
 - **Travail** : Éleveurs, chasseurs, artisans et dresseurs, tous artisans de la vie tribale et spirituelle.
 

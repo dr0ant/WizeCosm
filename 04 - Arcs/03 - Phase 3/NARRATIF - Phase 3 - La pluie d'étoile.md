@@ -1,3 +1,5 @@
+> ⚠️ **Version source/outline (2026-12-15)** — la version de lecture canonique est [[Phase 3 - La pluie d'étoiles]]. Conserver cette version pour ses beats uniques ; divergences listées dans l'index des Arcs.
+
 ![[IMG_0063.png]]
 
 Le jour se lève sur [[Fray]], nous sommes deux semaines avant le couronnement du nouveau roi. C'est le jour de la livraison de l'épée Mia. [[Hank]] , [[Jeanne]] , [[Öko]] et [[Taneï]] prirent alors la route pour la capitale de [[Contria]]. La journée était magnifiquement ensoleillée, bien heureusement l'épée était rangée dans une belle boite en bois blanc. 

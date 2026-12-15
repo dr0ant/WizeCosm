@@ -1,3 +1,5 @@
+> ⚠️ **Version source/outline (2026-12-15)** — la version de lecture canonique est [[Partie 1 - La traversée]]. Conserver cette version pour ses beats uniques ; divergences listées dans l'index des Arcs.
+
 De retour à [[Fray]], [[Hank]] rentra dans son foyer retrouver ces deux fils. Il fut surpris de constater qu'en son absence ils avaient tous les deux pris leur autonomie. [[Taneï]] s'était occupé du travail de la forge et [[Öko]] de la gestion des registres de commande. Après tout, ces derniers avaient désormais 16 ans, ils ne seraient bientôt plus des enfants. 
 
 Hank annonça alors à ses fils sa mission. Hank ne s'était jamais absenté pour une période aussi prolongée, mais les deux jeunes hommes semblaient plus intrigués

@@ -1,3 +1,5 @@
+> ⚠️ **Version source/outline (2026-12-15)** — la version de lecture canonique est [[Partie 3 - Rencontre équipages Yamés ¦ Gamé]]. Conserver cette version pour ses beats uniques ; divergences listées dans l'index des Arcs.
+
 
 /* POINT DE VUE GAMÉ */
 

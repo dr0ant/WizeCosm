@@ -1,3 +1,4 @@
+> Note de source (2026-12-15) : la présentation ci-dessous est un résumé. En cas de divergence, les notes détaillées de `00 - Univers/` et `01 - Géographie/` font foi.
 
 # Univers WizeCosm
 ![alt text](/05%20-%20Assets/new_map.png)

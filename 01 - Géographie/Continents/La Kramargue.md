@@ -36,7 +36,7 @@ Les nains habitent principalement dans les montagnes et les grottes, laissant un
 La Kramargue est **autosuffisante** grâce à ses nombreuses **ressources minières**. Les nains dominent l’**industrie métallurgique**, tandis que les orcs pratiquent l’**élevage et le commerce du bétail**. 
 
 Le continent a longtemps eu peu de contacts avec l'extérieur jusqu'à la construction de **ports Yamé** par [[Les Hommes]] et [[00 - Univers/Les Races/Les Nains|Les Nains]] :
-- **[[Port de jifu]]** : Dédié à l'exportation de matériaux vers [[L’Aldisil]], transport effectué par les hommes et [[00 - Univers/Les Races/Les Phoséidiens|Les Phoséidiens]].  
+- **[[Port de jifu]]** : Dédié à l'exportation de matériaux vers [[L'Aldisil]], transport effectué par les hommes et [[00 - Univers/Les Races/Les Phoséidiens|Les Phoséidiens]].  
 - **[[Port d'Emarion]]** : Dédié aux échanges avec [[L'Amarthie]] et principalement [[Sterdia]].
 - **[[Port de Karmazon]]** : Dédié aux échanges avec [[La Kritia]].
 

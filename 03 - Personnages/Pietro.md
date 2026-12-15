@@ -1,4 +1,27 @@
+---
+type: personnage
+statut: fiche canonique — points à arbitrer en fin de fiche
+---
+
+# Pietro
+
 ![[IMG_3418.png]]
+
+## 📝 Informations de base
+
+| Champ | Valeur |
+|---|---|
+| Race / Peuple | Nain |
+| Faction / orientation | Non précisée dans la fiche (concepts Yamé/Gamé non appliqués ici) |
+| Affiliation(s) | Culte de la lumière (branche « conception » : bâtiment, construction navale, remparts, eau) — la fiche dit aussi une fois « culte du soleil » ; Ordre Cosmer (examen réussi) |
+| Arme(s) principale(s) | Marteau (moitié de son poids, à une main) ; bouclier (expert) ; armure confectionnée par le culte |
+| Style de combat | Force/endurance + esquive/parade (combat de sélection de 4 h contre un Sar-Elf archer magique, sans porter de coup) |
+| Origines | Côte sud de Garok ; orphelin à 10 ans (parents retrouvés morts, sans trace de combat — cause annoncée : création de l'anneau d'Hapotshy) ; recueilli par des prêtres nains du culte |
+| Âges clés | ≈35 ans : contacté par l'ordre Cosmer pour des temples ; examen après 2 ans de préparation |
+| Réalisations | Plans de la bâtisse du culte à Glothäm et de sa flotte ; dessine les 6 Grandes arènes régionales et l'arène du Tournoi du MLC à la défaite de Paléisto |
+| Relations clés | [[Hank]] et [[Seguy]] (amitié de guerre, Grande guerre Cosmer) ; meilleur ami devenu guerrier rempart du Culte (non nommé) |
+
+## 📜 Backstory — texte original (conservé tel quel)
 
 Pietro est un nain Cosmer mais il est aussi rattaché au culte du soleil.
 
@@ -29,3 +52,14 @@ Il se fit alors grandement remarqué par l'ordre des Cosmer qui l'accepta en son
 Peu après la grande guerre Cosmer démarre. C'est alors que Pietro fait la connaissance de Hank & Seguy. Ensemble dans plusieurs batailles ils créent des liens d'amitié solide.
 
 À la défaite de Paléisto, Pietro dessine les 6 Grandes arènes des tournois régionaux des Cosmers, mais aussi l'arène du tournois du MLC, Lieux légendaires immuables par constriction qui on vu passer les plus grands guerriers de ce monde !
+
+## ⚠️ Points à arbitrer (conflits documentés, non tranchés ici)
+
+- Culte « du soleil » (1re phrase) contre « de la lumière » (reste de la fiche) : même culte ou deux ? À arbitrer.
+- Garok ici contre Garock dans la fiche Bhaus ; Hapotshy ici contre Hapotschy (fiche Plénitude, vide).
+- Auteur de l'anneau d'Hapotshy : inconnu dans la fiche.
+
+## 🗃️ Sources
+- Fiche originale ci-dessus.
+- Reformulation templatisée 2026-04 archivée dans `_archive/claude-reformulations-2026-04/` (non canonique : contient des inventions, voir points à arbitrer).
+

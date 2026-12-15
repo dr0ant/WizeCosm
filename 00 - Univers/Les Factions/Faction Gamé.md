@@ -45,7 +45,7 @@ Les prières consistent souvent en des méditations, des manipulations d’aura 
 ---
 
 ### **5. Relations entre Gamé et Yamé**
-Les peuples de la Faction Gamé se sont unis afin de préserver l’équilibre et la paix spirituelle sur les continents d’[[L’Aldisil]] et des [[Les Abysses de Ktana]].  
+Les peuples de la Faction Gamé se sont unis afin de préserver l’équilibre et la paix spirituelle sur les continents d’[[L'Aldisil]] et des [[Les Abysses de Ktana]].  
 
 Ils perçoivent la philosophie Yamé comme une **dérive matérialiste**, reposant sur la dépendance aux ressources physiques plutôt qu’à la force intérieure du Cosm.  
 Pour les Gamés, l’extraction excessive et l’industrialisation représentent un déséquilibre dangereux menaçant le tissu même du monde.  

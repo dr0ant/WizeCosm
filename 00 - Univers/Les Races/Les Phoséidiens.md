@@ -2,7 +2,7 @@
 - Nom de la civilisation : **Les Phoséidiens**  
 - Population totale : Deuxième peuple le plus nombreux de [[WizeCosm]], juste après [[Les Hommes]].  
 - Localisation géographique :  
-  - **Aires principales** : Les abysses situés entre [[L’Amarthie]] et [[L’Aldisil]].  
+  - **Aires principales** : Les abysses situés entre [[L'Amarthie]] et [[L'Aldisil]].  
   - **Régions spécifiques** :  
     - [[Les Abysses de Ktana]] (Nord) — affiliés à la [[Faction Gamé]].  
     - [[Les Abysses de N’Yla]] (Sud) — affiliés à la [[Faction Yamé]].  
@@ -67,7 +67,7 @@
 
 ### **6. Relations extérieures**
 - **Alliances** :  
-  - **Ktana (Nord)** : proche des **Elfs Gamé** et des nations de [[L’Aldisil]].  
+  - **Ktana (Nord)** : proche des **Elfs Gamé** et des nations de [[L'Aldisil]].  
   - **N’Yla (Sud)** : allié majeur des mondes **Yamés**, particulièrement des [[Les Hommes]] et [[Les Nains]].  
 - **Rivalités** : Conflit ancestral entre **Ktana et N’Yla**, leur division politique et religieuse étant une conséquence directe de l’effondrement de [[Les Abysses de Nacci]].  
 - **Politique globale** : Tendance isolationniste, chaque courant défendant sa propre monarchie.  

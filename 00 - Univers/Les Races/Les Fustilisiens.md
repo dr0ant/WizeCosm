@@ -1,8 +1,8 @@
 ### **1. Informations générales**
 - Nom de la civilisation : **Les Fustilisiens**  
-- Origines : Nés de la fusion du [[Le Cosm]] avec la nature luxuriante de [[L’Aldisil]], peu avant la création des pierres légendaires.  
+- Origines : Nés de la fusion du [[Le Cosm]] avec la nature luxuriante de [[L'Aldisil]], peu avant la création des pierres légendaires.  
 - Type de race : Forme de vie **végétoïde**, mêlant conscience et essence végétale.  
-- Localisation géographique : Grande forêt entourant [[Helboug]], proche du territoire des [[Les Elfs de l’arbre]].  
+- Localisation géographique : Grande forêt entourant [[Helboug]], proche du territoire des [[Les Elfs de l'arbre]].  
 - Population totale : Faible en nombre, mais connue et respectée dans tout le monde Gamé.  
 
 ---
@@ -10,7 +10,7 @@
 ### **2. Organisation sociale**
 - Système politique :  
   - Dirigés par le **Grand Arbre**, entité souveraine et conscience commune du peuple Fustilisien.  
-  - Leur structure est étroitement liée à celle des [[Les Elfs de l’arbre]], leurs alliés spirituels.  
+  - Leur structure est étroitement liée à celle des [[Les Elfs de l'arbre]], leurs alliés spirituels.  
 - Relations intercommunautaires :  
   - Synergie totale avec les Elfs de l’arbre, avec lesquels ils partagent habitat et traditions.  
   - Peuple profondément pacifique, évitant tout conflit armé sauf en défense.  
@@ -60,7 +60,7 @@
 
 ### **6. Relations extérieures**
 - Alliés :  
-  - Les **[[Les Elfs de l’arbre]]**, partenaires spirituels et tactiques.  
+  - Les **[[Les Elfs de l'arbre]]**, partenaires spirituels et tactiques.  
   - Membres pacifiés de la **[[Faction Gamé]]**, après la fin des anciens conflits contre les **[[Les Sar-Elfs]]**.  
 - Ennemis :  
   - Vieux contentieux avec les Sar‑Elfs, opposés à la nature vivante et au Cosm organique.  
@@ -91,7 +91,7 @@
 
 ### **9. Histoire**
 - Origines :  
-  - Premiers nés du Cosm lors de sa diffusion en [[L’Aldisil]], marquant le début de la scission elfique.  
+  - Premiers nés du Cosm lors de sa diffusion en [[L'Aldisil]], marquant le début de la scission elfique.  
 - Événements marquants :  
   - Guerre ancienne contre les **Sar‑Elfs** pour préserver les forêts vivantes.  
   - Paix conclue sous la médiation de la **[[Faction Gamé]]**, actant la neutralité Fustilisienne.  

@@ -1,4 +1,26 @@
+---
+type: personnage
+statut: fiche canonique — points à arbitrer en fin de fiche
+---
+
+# Atriak
+
 ![[2021-02-02 21.41.22.png]]
+
+## 📝 Informations de base
+
+| Champ | Valeur |
+|---|---|
+| Race / Peuple | Humain (né en Kritia près des côtes d'Ahometh, enfance surtout en Amarthie) |
+| Faction / orientation | Yamé (corps d'infiltration) — faction ≠ race |
+| Affiliation(s) | Ordre des Cosmer (rejoint à part entière après le Tournoi des Cosmer, sur proposition du MLC) |
+| Arme(s) principale(s) | Arc |
+| Style de combat | Archerie, dissimulation, infiltration |
+| Statut de Cosmer | Cosmer |
+| Origines | Famille maternelle en Kritia dans l'armée d'Ahometh (apprentissage de l'arc) ; famille aussi en Amarthie |
+| Relations clés | [[Hank]] (encyclopédies des minerais) |
+
+## 📜 Backstory — texte original (conservé tel quel)
 
 Atriak est un Cosmer archer maître de la dissimulation.
 
@@ -19,3 +41,14 @@ A la fin du Tournois les membres du MLC le prennent à part, lui disant qu'ils c
 Il accepte, sa nouvelle liberté lui permet de retourner sur les terres de ses missions. Il démarre alors une encyclopédie des créatures & végétaux qu'il découvre ou redécouvre. Il passera alors 10 ans à répertorier les espèces, et apporta un nombre conséquent de connaissance à l'ordre Cosmer.
 
 Il s'associera avec Hank pour remplir les encyclopédies de minerais.
+
+## ⚠️ Points à arbitrer (conflits documentés, non tranchés ici)
+
+- Ahometh : armée/territoire côté Kritia dans le texte original — la reformulation 2026-04 le promouvait à tort en « continent ».
+- Chronologie MLC/Tournoi : dans son récit, le MLC existe déjà avant son entrée chez les Cosmer (voir aussi Bhaus, Pietro, Toël) — à harmoniser globalement.
+- Graphie « tournois des Cosmer » conservée dans le texte original.
+
+## 🗃️ Sources
+- Fiche originale ci-dessus.
+- Reformulation templatisée 2026-04 archivée dans `_archive/claude-reformulations-2026-04/` (non canonique : contient des inventions, voir points à arbitrer).
+
