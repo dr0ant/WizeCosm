@@ -13,6 +13,11 @@ on:
       - "08 - Novels/**"
       - "Readme.md"
       - "scripts/build_site.py"
+      - "scripts/build_map_data.py"
+      - "scripts/map_template.html"
+      - "map-data/raw/**"
+      - "05 - Assets/Logo/**"
+      - "05 - Assets/Portraits/**"
       - ".github/workflows/pages.yml"
   workflow_dispatch:
 
