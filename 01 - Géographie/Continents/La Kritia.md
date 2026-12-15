@@ -83,3 +83,15 @@ Les souverains de Kritia sont unis par la crainte d’une menace extérieure, ma
 - Avec l’Amarthie : les tensions sont permanentes, les Hommes de Kritia et ceux d’Amarthie ayant une rivalité historique.  
 - Avec les Sar-Elfs : malgré les conflits passés, des échanges commerciaux ont émergé, bien que teintés d’une profonde méfiance.  
 - Avec le reste du monde : Kritia est crainte pour sa puissance militaire, et peu de nations osent s’opposer frontalement à elle. Cependant, son besoin d’importer des ressources la rend dépendante des relations commerciales extérieures.
+
+## Toponymes cartographiques (PostGIS wizemap, export 2026-12-15)
+
+> Source : projet QGIS `WizeCosmMapQGIS.qgz` (2025-10-26) / PostGIS `wizecosm_NAS.wizemap` (exporté le 2026-12-15), assignation spatiale continent/pays recalculée. Noms et factions DB ≠ canon Obsidian : voir `_migration-audit/conflits-a-arbitrer.md` § Carte/PostGIS.
+
+- **Capitales** : Ahometh; Sekmeth; Naketh; Merketh; Irameth
+- **Ports** : —
+- **Lacs** : E'Lin; L'Oasis; L'Abyssius; La brêche; L'Aurore
+- **Rivières/fleuves** : La Fracture (fle); Le Jonchais (fle); Le Bexyl (fle); L'Arosé (fle); La Rive (riv); L'Autre Rive (riv); La Lune (riv); L'Ydrissiane (riv); La Cheminile (riv); Le cour d'eau (riv); L'Yzeur (riv); La Tibes (riv); La Plonis (riv); La Roilis (riv); La Riolade (riv); La Dow (riv); La Jow (riv); La Now (riv); La Merkitile (riv); La Jonchienne (riv); La Funimine (riv)
+- **Zones de front** (niveau d'altération DB 1–5) : Le Desert D'Arieth (alt. 5); Embouchure d'Oasis (alt. 4); Tombeau du Désert (alt. 5); Côte sablée (alt. 2); Dunes Tourmentée (alt. 2); Oasis rafiné (alt. 4); Crevasse ensablée (alt. 2)
+- **Villes (points)** : —
+- **Formes urbaines cartographiées** : Merketh

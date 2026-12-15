@@ -19,3 +19,8 @@ enrichi-auto: 2026-12-11
 
 - Statut définitif (CANON / PROPOSITION / CONFLIT) à trancher.
 - Wikilinks à recâbler vers la nouvelle architecture.
+
+## Zone d'intérêt cartographique (PostGIS, 2026-12-15)
+
+- `wizemap.Zone_of_interest` : **Crevasse d'Helboug**, niveau 75.
+- Mentionnée dans [[L'Aldisil]] comme ancien champ de bataille aux abords d'Helboug, à créatures Fustilisiennes altérées.

@@ -81,3 +81,15 @@ Les Abysses de N’Yla entretiennent des relations diplomatiques prudentes mais 
 - Avec les autres continents : partenariat industriel et militaire, mais sous haute surveillance.  
 
 N’Yla demeure l’un des bastions les plus puissants et militarisés de la [[Faction Yamé]], défendant son influence autant par la force que par la maîtrise technologique.
+
+## Toponymes cartographiques (PostGIS wizemap, export 2026-12-15)
+
+> Source : projet QGIS `WizeCosmMapQGIS.qgz` (2025-10-26) / PostGIS `wizecosm_NAS.wizemap` (exporté le 2026-12-15), assignation spatiale continent/pays recalculée. Noms et factions DB ≠ canon Obsidian : voir `_migration-audit/conflits-a-arbitrer.md` § Carte/PostGIS.
+
+- **Capitales** : Frillion
+- **Ports** : —
+- **Lacs** : —
+- **Rivières/fleuves** : —
+- **Zones de front** (niveau d'altération DB 1–5) : Marécages Abyssales (alt. 5); Fort oublié (alt. 2)
+- **Villes (points)** : —
+- **Formes urbaines cartographiées** : La Mine; Le champ; Frillion; La Gabelle; Moon; TrirasKul; Le repère; La Raie; Les îlots; Kloon; L'Ecaille; La Faille; L'Arète; Titikul

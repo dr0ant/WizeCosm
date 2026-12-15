@@ -90,3 +90,15 @@ Seules les nations affiliées à la **[[Faction Gamé]]** entretiennent des rela
 
 Les explorateurs étrangers décrivent Aldisil comme un royaume d’harmonie vivante, fascinant mais difficile d’accès, protégé par ses forêts, ses montagnes et ses murmures magiques.  
 Malgré son isolement, son influence spirituelle s’étend à travers le monde, inspirant autant de respect que de convoitise.
+
+## Toponymes cartographiques (PostGIS wizemap, export 2026-12-15)
+
+> Source : projet QGIS `WizeCosmMapQGIS.qgz` (2025-10-26) / PostGIS `wizecosm_NAS.wizemap` (exporté le 2026-12-15), assignation spatiale continent/pays recalculée. Noms et factions DB ≠ canon Obsidian : voir `_migration-audit/conflits-a-arbitrer.md` § Carte/PostGIS.
+
+- **Capitales** : Akoray; Franball; Helboug
+- **Ports** : —
+- **Lacs** : l'Ÿdule; Le Haï; l'Aimé; Le Zwarte; Le Mome; Le Houleux
+- **Rivières/fleuves** : Le Lent (fleu); Le Vent (fle); le Xhul (fleu); L'Ÿsol (fle); L'Intrue (fle); La Fleurale (riv); La Piquée (riv); L'Ashill (riv); l'Ombrage (rv); L'Alux (riv); L'Aluz (riv); La Luxie (riv); La Courre (riv); la Boue (riv); La croisée (riv); La Quotidienne (riv); La Tehïe (riv); La Kimina (riv); La Profidie (riv); La Blueue (riv); L'Invisible (riv); La Signature (riv); La Sidilia (riv); La Bakirial (riv); L'Ancêtre (riv); L'Abilicil (riv)
+- **Zones de front** (niveau d'altération DB 1–5) : Glacier Altéré (alt. 3); Embouchure D'Azizia (alt. 1); La Crevasse (alt. 3); La Crevasse 2 (alt. 5); La Montagne de Surl (alt. 3); Les Plaines du couchant (alt. 2); Le lit de Xull 1 (alt. 3); le lit de Xul 2 (alt. 3)
+- **Villes (points)** : Tel'Arthas; Calion; Nymëas
+- **Formes urbaines cartographiées** : Nymëas; Helboug

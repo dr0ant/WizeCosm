@@ -80,3 +80,14 @@ Leur expertise en **magie naturelle** attire l’intérêt d’autres civilisati
 
 Ktana est perçu comme le principal pilier de la [[Faction Gamé]], surpassant même N’Yla en taille, densité et influence mystique.
 
+## Toponymes cartographiques (PostGIS wizemap, export 2026-12-15)
+
+> Source : projet QGIS `WizeCosmMapQGIS.qgz` (2025-10-26) / PostGIS `wizecosm_NAS.wizemap` (exporté le 2026-12-15), assignation spatiale continent/pays recalculée. Noms et factions DB ≠ canon Obsidian : voir `_migration-audit/conflits-a-arbitrer.md` § Carte/PostGIS.
+
+- **Capitales** : Frittion
+- **Ports** : —
+- **Lacs** : —
+- **Rivières/fleuves** : —
+- **Zones de front** (niveau d'altération DB 1–5) : Ruines Abyssales (alt. 3); Grottes Abyssalles (alt. 2); le ban affamé (alt. 4)
+- **Villes (points)** : —
+- **Formes urbaines cartographiées** : Les Kignes; Frittion; La canopée; Le champ d'algues; La voie; Les eaux vives; La Flaque; l'envol; Pince; Les caves

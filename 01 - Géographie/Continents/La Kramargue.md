@@ -69,3 +69,15 @@ Contrairement aux autres continents, la Kramargue a connu **peu de conflits** gr
 
 ### **10. Relations avec les Autres Continents**
 Historiquement **isolée**, la Kramargue a vu ses interactions augmenter grâce aux **ports Gamé** construits par les **elfes et humains**. Ces ports facilitent aujourd’hui les **échanges commerciaux** et **migrations** avec le reste du monde.
+
+## Toponymes cartographiques (PostGIS wizemap, export 2026-12-15)
+
+> Source : projet QGIS `WizeCosmMapQGIS.qgz` (2025-10-26) / PostGIS `wizecosm_NAS.wizemap` (exporté le 2026-12-15), assignation spatiale continent/pays recalculée. Noms et factions DB ≠ canon Obsidian : voir `_migration-audit/conflits-a-arbitrer.md` § Carte/PostGIS.
+
+- **Capitales** : Garok; Crork
+- **Ports** : Port d'Emarion (Port Nain); Port de jifu (Port Nain); Port de Karmazon (Port Nain)
+- **Lacs** : Goutte; L'estielle; Le Roilleaux; Le Cubrik; Le bassin; Maindoe; Le Merdial; La botte; Le Lord; Le Suss; Le Gouillon; Le Tour; Le Fiwi; L'embouchure
+- **Rivières/fleuves** : Nakir (fle); Lottes (riv); Seroil (riv); Silo (fleu); Fluve (riv); Kimno (riv); Nimko (riv); Vyper (fle); Queue (riv); Patte (riv); L'aile (riv); La tête (riv)
+- **Zones de front** (niveau d'altération DB 1–5) : La jonction (alt. 2); La côte Ardue (alt. 4); le croissant (alt. 3); La Plaine Noire (alt. 5)
+- **Villes (points)** : Saptrion; Rusion; Emarion; Aradull; Jifu; Natria; Cliesal; Gardedur; Tromperelle; Zullrock; Montragor; Karmazon; Draskara
+- **Formes urbaines cartographiées** : Crork; Garock

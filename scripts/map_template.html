@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Carte du monde de WizeCosm — Globe & carte interactive</title>
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<style>
+  :root{--ink:#16283f;--sea:#14507a;--gold:#b5893c;--paper:#f7f3ea;--dark:#0d1526}
+  *{box-sizing:border-box}
+  body{margin:0;font-family:Georgia,'Iowan Old Style',Palatino,serif;background:var(--paper);color:#1c2733}
+  header.site{background:var(--dark);color:#f3ead8;padding:.7em 1em;display:flex;flex-wrap:wrap;gap:1em;align-items:center;position:sticky;top:0;z-index:1200}
+  header.site a{color:#f3ead8;text-decoration:none;font-family:system-ui,sans-serif;font-size:.92em}
+  header.site .brand{font-family:Georgia,serif;font-size:1.25em;color:#e8c87a;letter-spacing:.04em}
+  header.site nav{display:flex;gap:1em;flex-wrap:wrap}
+  header.site a:hover{color:#e8c87a}
+  .toolbar{display:flex;flex-wrap:wrap;gap:.6em;align-items:center;padding:.7em 1em;background:#fffdf6;border-bottom:1px solid #e3d9c3;font-family:system-ui,sans-serif;font-size:.9em}
+  .toolbar button,.toolbar select{font:inherit;padding:.35em .8em;border:1px solid #b8a77e;background:#fff;border-radius:20px;cursor:pointer}
+  .toolbar button.active{background:var(--ink);color:#f3ead8;border-color:var(--ink)}
+  .toolbar label{display:inline-flex;gap:.3em;align-items:center;cursor:pointer}
+  .layout{display:flex;gap:0;align-items:stretch}
+  #stage{flex:1 1 auto;position:relative;height:calc(100vh - 150px);min-height:480px;background:radial-gradient(ellipse at 50% 40%,#16324f 0%,#0a1626 70%)}
+  #globe-wrap,#map{position:absolute;inset:0}
+  #map{display:none;background:#0d2c47}
+  .leaflet-container{background:#0d2c47}
+  aside{width:340px;flex:0 0 340px;overflow-y:auto;padding:1em 1.1em;background:#fffdf6;border-left:1px solid #e3d9c3;height:calc(100vh - 150px)}
+  aside h2{margin:.1em 0 .4em;font-size:1.35em;color:var(--ink)}
+  .badge{display:inline-block;font-family:system-ui,sans-serif;font-size:.72em;letter-spacing:.06em;text-transform:uppercase;background:var(--sea);color:#fff;border-radius:4px;padding:.15em .5em;margin-bottom:.5em}
+  .badge.yame{background:#8a6d2b}.badge.game{background:#2b6ea8}.badge.neutre{background:#6b7280}
+  aside dl{display:grid;grid-template-columns:auto 1fr;gap:.25em .8em;font-size:.94em}
+  aside dt{font-family:system-ui,sans-serif;font-size:.78em;text-transform:uppercase;letter-spacing:.05em;color:#7a6a45;padding-top:.15em}
+  aside dd{margin:0}
+  aside a{color:var(--sea)}
+  .marker{position:absolute;transform:translate(-50%,-130%);pointer-events:auto;cursor:pointer;font-family:system-ui,sans-serif;font-size:11px;color:#ffe9b0;text-shadow:0 1px 3px #000;text-align:center;white-space:nowrap}
+  .marker .dot{display:block;width:9px;height:9px;margin:2px auto 0;border-radius:50%;background:#e8c87a;border:1.5px solid #fff3d6;box-shadow:0 0 6px #000}
+  .clabel{position:absolute;transform:translate(-50%,-50%);pointer-events:none;font-size:15px;letter-spacing:.14em;color:#fff8e6;text-shadow:0 1px 4px #000,0 0 12px #000;text-transform:uppercase}
+  .hint{font-family:system-ui,sans-serif;font-size:.82em;color:#6b5f45;margin-top:1em}
+  footer{padding:1em;font-family:system-ui,sans-serif;font-size:.85em;color:#6b5f45;border-top:1px solid #e3d9c3;background:#fffdf6}
+  @media (max-width:900px){.layout{flex-direction:column}#stage{height:55vh}aside{width:auto;flex:none;height:auto;border-left:none;border-top:1px solid #e3d9c3}}
+</style>
+</head>
+<body>
+<header class="site">
+  <a class="brand" href="../">WizeCosm</a>
+  <nav>
+    <a href="../00%20-%20Univers/00%20-%20Univers%20HOME.html">Univers</a>
+    <a href="../01%20-%20G%C3%A9ographie/01%20-%20G%C3%A9ographie%20HOME.html">Géographie</a>
+    <a href="../03%20-%20Personnages/03%20-%20Personnages%20HOME.html">Personnages</a>
+    <a href="../04%20-%20Arcs/04%20-%20Arcs%20HOME.html">Arcs</a>
+    <a href="../02%20-%20TimeLine/Globale%20TimeLine.html">Chronologie</a>
+    <a href="./"><strong>Carte du monde</strong></a>
+  </nav>
+</header>
+
+<div class="toolbar">
+  <button id="btn-globe" class="active">🌍 Globe</button>
+  <button id="btn-flat">🗺️ Carte plate</button>
+  <label><input type="checkbox" id="chk-rotate" checked> Rotation auto</label>
+  <span id="layers-flat">
+    <label><input type="checkbox" class="lyr" data-layer="pays" checked> Pays</label>
+    <label><input type="checkbox" class="lyr" data-layer="capitales" checked> Capitales</label>
+    <label><input type="checkbox" class="lyr" data-layer="ports" checked> Ports</label>
+    <label><input type="checkbox" class="lyr" data-layer="rivieres" checked> Rivières</label>
+    <label><input type="checkbox" class="lyr" data-layer="lacs" checked> Lacs</label>
+    <label><input type="checkbox" class="lyr" data-layer="front_zones" checked> Zones de front</label>
+    <label><input type="checkbox" class="lyr" data-layer="villes"> Villes</label>
+  </span>
+  <select id="search"><option value="">🔎 Rechercher un lieu…</option></select>
+</div>
+
+<div class="layout">
+  <div id="stage">
+    <div id="globe-wrap"></div>
+    <div id="map"></div>
+  </div>
+  <aside id="info">
+    <span class="badge">Monde de WizeCosm</span>
+    <h2>La planète WizeCosm</h2>
+    <p>Glissez le globe pour explorer, cliquez une capitale (◉) ou un pays pour ouvrir sa fiche.
+    La carte plate offre les couches détaillées (pays, capitales, ports, rivières, zones de front…).</p>
+    <dl>
+      <dt>Continents</dt><dd>Amarthie, Aldisil, Kramargue, Kritia, Archipel des Îles Émergées</dd>
+      <dt>Abysses</dt><dd>Ktana (Gamé), N'Yla (Yamé), Nacci (ancien empire), Abysses oubliés</dd>
+      <dt>Source</dt><dd>QGIS <em>WizeCosmMapQGIS.qgz</em> (2025-10-26) · PostGIS <code>wizecosm_NAS.wizemap</code></dd>
+    </dl>
+    <p class="hint">Données : polygones PostGIS simplifiés (export 2026-12-15). Les noms/faction DB sont signalés quand ils divergent du canon Obsidian (Frittion/Frillion, Garok…). Voir le <a href="../_migration-audit/conflits-a-arbitrer.html">document des arbitrages</a>.</p>
+  </aside>
+</div>
+
+<footer>WizeCosm — bible documentaire · <a href="../">Accueil du site</a> · <a href="https://github.com/dr0ant/WizeCosm">Code source sur GitHub</a></footer>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script>
+const $ = s => document.querySelector(s);
+const DATA = {};
+let featuresIndex = []; // {name, kind, props, feature, centroid:[lat,lon]}
+async function loadAll(){
+  for (const n of ["continents","pays","abysses","capitales","ports","lacs","rivieres","front_zones","zones_interet","villes","ville_shape"]){
+    try { DATA[n] = await (await fetch(`./data/${n}.geojson`)).json(); } catch(e){ DATA[n] = {type:"FeatureCollection",features:[]}; }
+  }
+  for (const [layer, fc] of Object.entries(DATA)){
+    for (const f of fc.features){
+      const p = f.properties || {};
+      const c = centroidOf(f.geometry);
+      featuresIndex.push({name:p.name||"?", kind:p.kind||layer, props:p, feature:f, centroid:c, layer});
+    }
+  }
+  const sel = $("#search");
+  const sorted = [...featuresIndex].filter(f=>["continent","pays","capitale","abysses","port"].includes(f.kind))
+    .sort((a,b)=>a.name.localeCompare(b.name,"fr"));
+  for (const f of sorted){
+    const o = document.createElement("option");
+    o.value = featuresIndex.indexOf(f); o.textContent = `${f.name} (${f.kind})`;
+    sel.appendChild(o);
+  }
+}
+function centroidOf(geom){
+  if(!geom) return [0,0];
+  const pts=[];
+  const walk = c => { if(Array.isArray(c)){ if(typeof c[0]==="number") pts.push(c); else c.forEach(walk);} };
+  walk(geom.coordinates);
+  if(!pts.length) return [0,0];
+  // largest-ring approximation: mean of all points is fine for labels at this scale
+  let x=0,y=0; for(const [a,b] of pts){x+=a;y+=b;}
+  return [y/pts.length, x/pts.length]; // [lat, lon]
+}
+function showInfo(f){
+  const p = f.props, el = $("#info");
+  const rows = [];
+  const row = (k,v) => { if(v) rows.push(`<dt>${k}</dt><dd>${v}</dd>`); };
+  row("Type", p.kind);
+  row("Continent", p.continent);
+  row("Pays", p.pays);
+  row("Capitale", p.capitale);
+  if(p.faction) row("Faction", p.faction + (p.faction_db && p.faction_db!==p.faction ? ` <em>(base PostGIS : ${p.faction_db} — voir arbitrages)</em>` : ""));
+  row("Peuple", p.peuple);
+  row("Peuple / race (DB)", p.peuple || "");
+  if(p.type) row("Type (DB)", p.type);
+  if(p.alter_leve) row("Altération", "niveau " + p.alter_leve + " / 5 (échelle DB)");
+  if(p.level) row("Niveau", p.level);
+  const [lat,lon] = f.centroid || [0,0];
+  row("Coordonnées", `${lat.toFixed(2)}°, ${lon.toFixed(2)}° (équiréctangulaire)`);
+  const link = p.note ? `<p><a href="../${p.note.split("/").map(encodeURIComponent).join("/")}">Lire la note dans le vault →</a></p>` : "";
+  el.innerHTML = `<span class="badge">${p.kind||""}</span><h2>${p.name||""}</h2>
+    ${p.desc?`<p>${p.desc}</p>`:""}<dl>${rows.join("")}</dl>${link}
+    <p class="hint">Source : PostGIS wizemap / QGIS WizeCosmMapQGIS.qgz.</p>`;
+}
+/* ---------- point in polygon (for globe picking) ---------- */
+function pipRing(pt, ring){
+  let inside=false;
+  for(let i=0,j=ring.length-1;i<ring.length;j=i++){
+    const xi=ring[i][0], yi=ring[i][1], xj=ring[j][0], yj=ring[j][1];
+    if(((yi>pt[1])!==(yj>pt[1])) && (pt[0] < (xj-xi)*(pt[1]-yi)/(yj-yi)+xi)) inside=!inside;
+  } return inside;
+}
+function pip(pt, geom){
+  if(!geom) return false;
+  const polys = geom.type==="Polygon" ? [geom.coordinates] : geom.type==="MultiPolygon" ? geom.coordinates : [];
+  for(const poly of polys){
+    if(!pipRing(pt, poly[0])) continue;
+    let hole=false; for(let k=1;k<poly.length;k++) if(pipRing(pt, poly[k])) hole=true;
+    if(!hole) return true;
+  } return false;
+}
+/* ---------- Globe (three.js) ---------- */
+let globe = null;
+function latLonToVec3(lat, lon, r){
+  const phi = (90-lat)*Math.PI/180, theta = (lon+180)*Math.PI/180;
+  return new THREE.Vector3(-r*Math.sin(phi)*Math.cos(theta), r*Math.cos(phi), r*Math.sin(phi)*Math.sin(theta));
+}
+function initGlobe(){
+  const wrap = $("#globe-wrap");
+  const renderer = new THREE.WebGLRenderer({antialias:true, alpha:true});
+  renderer.setPixelRatio(Math.min(devicePixelRatio,2));
+  wrap.appendChild(renderer.domElement);
+  const scene = new THREE.Scene();
+  const camera = new THREE.PerspectiveCamera(42, 1, 0.1, 100); camera.position.z = 3.1;
+  const group = new THREE.Group(); scene.add(group);
+  new THREE.TextureLoader().load("./texture.jpg", tex => {
+    const sphere = new THREE.Mesh(new THREE.SphereGeometry(1, 72, 72),
+      new THREE.MeshBasicMaterial({map: tex}));
+    sphere.name = "sphere"; group.add(sphere);
+  });
+  // atmosphere glow
+  const glow = new THREE.Mesh(new THREE.SphereGeometry(1.06, 72, 72),
+    new THREE.ShaderMaterial({vertexShader:"varying vec3 vN; void main(){vN=normalize(normalMatrix*normal); gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.0);}",
+      fragmentShader:"varying vec3 vN; void main(){float i=pow(0.68-dot(vN,vec3(0.,0.,1.)),3.0); gl_FragColor=vec4(0.35,0.65,0.95,1.0)*i;}",
+      blending:THREE.AdditiveBlending, side:THREE.BackSide, transparent:true}));
+  scene.add(glow); glow.userData.follow = true;
+  // markers + labels (HTML overlay)
+  const markers = [];
+  for (const f of featuresIndex.filter(x=>x.kind==="capitale")){
+    const [lat,lon] = f.centroid;
+    const div = document.createElement("div"); div.className="marker";
+    div.innerHTML = `${f.name}<span class="dot"></span>`;
+    div.onclick = () => showInfo(f);
+    wrap.appendChild(div);
+    markers.push({el:div, pos:latLonToVec3(lat,lon,1), label:false});
+  }
+  for (const f of featuresIndex.filter(x=>x.kind==="continent")){
+    const [lat,lon] = f.centroid;
+    const div = document.createElement("div"); div.className="clabel"; div.textContent=f.name;
+    wrap.appendChild(div);
+    markers.push({el:div, pos:latLonToVec3(lat,lon,1), label:true});
+  }
+  let dragging=false, px=0, py=0, lastInteract=0;
+  const el = renderer.domElement;
+  el.addEventListener("pointerdown", e=>{dragging=true;px=e.clientX;py=e.clientY;lastInteract=performance.now();});
+  addEventListener("pointerup", ()=>dragging=false);
+  addEventListener("pointermove", e=>{
+    if(!dragging) return;
+    group.rotation.y += (e.clientX-px)*0.005;
+    group.rotation.x += (e.clientY-py)*0.005;
+    group.rotation.x = Math.max(-1.1, Math.min(1.1, group.rotation.x));
+    px=e.clientX; py=e.clientY; lastInteract=performance.now();
+  });
+  el.addEventListener("click", e=>{
+    if(Math.abs(e.movementX)>3) return;
+    const r = el.getBoundingClientRect();
+    const mouse = new THREE.Vector2(((e.clientX-r.left)/r.width)*2-1, -((e.clientY-r.top)/r.height)*2+1);
+    const ray = new THREE.Raycaster(); ray.setFromCamera(mouse, camera);
+    const hit = ray.intersectObject(group, true)[0];
+    if(!hit || !hit.uv) return;
+    const lon = hit.uv.x*360-180, lat = 90-hit.uv.y*180;
+    const layers = ["pays","continents","abysses"];
+    for(const layer of layers){
+      const f = (DATA[layer]?.features||[]).find(ft=>pip([lon,lat], ft.geometry));
+      if(f){ const rec = featuresIndex.find(x=>x.feature===f); if(rec){ showInfo(rec); return; } }
+    }
+  });
+  let targetQuat = null;
+  function resize(){
+    const w = wrap.clientWidth, h = wrap.clientHeight;
+    renderer.setSize(w,h); camera.aspect=w/h; camera.updateProjectionMatrix();
+  }
+  new ResizeObserver(resize).observe(wrap); resize();
+  const v = new THREE.Vector3();
+  (function animate(){
+    requestAnimationFrame(animate);
+    if(targetQuat){ group.quaternion.slerp(targetQuat, 0.07); if(group.quaternion.angleTo(targetQuat)<0.01) targetQuat=null; }
+    else if($("#chk-rotate").checked && !dragging && performance.now()-lastInteract>2500 && !$("#btn-flat").classList.contains("active")) group.rotation.y += 0.0016;
+    glow.quaternion.copy(group.quaternion);
+    renderer.render(scene,camera);
+    for(const m of markers){
+      v.copy(m.pos).applyQuaternion(group.quaternion);
+      const facing = v.z > 0.25;
+      const p = v.clone().project(camera);
+      const w=wrap.clientWidth,h=wrap.clientHeight;
+      m.el.style.display = facing ? "block" : "none";
+      if(facing){ m.el.style.left = ((p.x*0.5+0.5)*w)+"px"; m.el.style.top = ((-p.y*0.5+0.5)*h)+"px"; }
+    }
+  })();
+  return { group, rotateTo(lat,lon){
+    const p = latLonToVec3(lat,lon,1).normalize();
+    targetQuat = new THREE.Quaternion().setFromUnitVectors(p, new THREE.Vector3(0,0,1));
+    lastInteract=performance.now();
+  }};
+}
+/* ---------- Flat map (Leaflet, CRS.Simple = equirectangular) ---------- */
+let flat = null;
+const flatLayers = {};
+function initFlat(){
+  const crs = L.CRS.Simple;
+  const map = L.map("map", {crs, minZoom:-3, maxZoom:4, zoomControl:true});
+  L.imageOverlay("./texture.jpg", [[-90,-180],[90,180]]).addTo(map);
+  map.fitBounds([[-80,-175],[80,175]]);
+  const styles = {
+    continents: {color:"#e8c87a", weight:1.6, fillOpacity:0.10},
+    pays: {color:"#ffffff", weight:1.2, fillOpacity:0.13},
+    abysses: {color:"#9fd8ff", weight:1, fillOpacity:0.10, dashArray:"4 3"},
+  };
+  for(const [name, fc] of Object.entries(DATA)){
+    if(!fc) continue;
+    const layer = L.geoJSON(fc, {
+      style: f => {
+        if(name==="front_zones"){ const l=f.properties.alter_leve||3; return {color:"#ff5a3c", weight:1, fillColor:"#ff5a3c", fillOpacity:0.06+l*0.05}; }
+        if(name==="rivieres") return {color:"#7fd4ff", weight:1.1, opacity:0.75};
+        if(name==="lacs") return {color:"#5db9f5", fillColor:"#5db9f5", fillOpacity:0.7, weight:0.6};
+        return styles[name.split("_")[0]] || styles[name] || {color:"#fff", weight:1, fillOpacity:0.15};
+      },
+      pointToLayer: (f, latlng) => L.circleMarker(latlng, {radius: name==="capitales"?5:3.5, color:"#fff",
+        fillColor: name==="capitales" ? (f.properties.faction==="Gamé"?"#4db8ff":f.properties.faction==="Neutre"?"#cccccc":"#e3b341") : "#ffb347",
+        fillOpacity:0.95, weight:1.2}),
+      onEachFeature: (f, layer) => {
+        layer.on("click", () => { const rec = featuresIndex.find(x=>x.feature===f); if(rec) showInfo(rec); });
+        if(f.properties.name) layer.bindTooltip(f.properties.name, {sticky:true});
+      }
+    });
+    flatLayers[name] = layer;
+  }
+  for(const [name, layer] of Object.entries(flatLayers)){
+    const on = document.querySelector(`.lyr[data-layer="${name}"]`)?.checked;
+    if(name==="continents"||name==="abysses") layer.addTo(map);
+    else if(on) layer.addTo(map);
+  }
+  document.querySelectorAll(".lyr").forEach(cb => cb.addEventListener("change", () => {
+    const l = flatLayers[cb.dataset.layer]; if(!l) return;
+    cb.checked ? l.addTo(map) : map.removeLayer(l);
+  }));
+  return map;
+}
+/* ---------- view switching + search ---------- */
+function setView(flatMode){
+  $("#btn-globe").classList.toggle("active", !flatMode);
+  $("#btn-flat").classList.toggle("active", flatMode);
+  $("#globe-wrap").style.display = flatMode ? "none" : "block";
+  $("#map").style.display = flatMode ? "block" : "none";
+  if(flatMode){
+    if(!flat) flat = initFlat();
+    setTimeout(()=>flat.invalidateSize(), 60);
+  }
+}
+$("#btn-globe").onclick = () => setView(false);
+$("#btn-flat").onclick = () => setView(true);
+$("#search").addEventListener("change", e=>{
+  const f = featuresIndex[+e.target.value]; if(!f) return;
+  showInfo(f);
+  if($("#btn-flat").classList.contains("active") && flat){
+    const b = L.geoJSON(f.feature).getBounds(); if(b.isValid()) flat.fitBounds(b.pad(0.35));
+  } else if(globe){
+    globe.rotateTo(f.centroid[0], f.centroid[1]);
+  }
+});
+(async () => {
+  await loadAll();
+  globe = initGlobe();
+})();
+</script>
+</body>
+</html>

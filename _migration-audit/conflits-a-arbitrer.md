@@ -59,3 +59,13 @@ statut: conflits documentés — arbitrages auteur en attente (2026-12-15)
 37. Dossiers `WizeCosm - MMOPRG` (existant) et `WizeCosm - MMORPG` (Evernote migré) : fusionner ou distinguer ?
 38. `summary.md` et `Claude_Arcs_summary.md` : synthèses secondaires divergentes, signalées comme non canoniques — décider de les archiver ou de les réécrire depuis le canon.
 39. Lieutenants de Plénitude : l'union Yamé-Gamé relève-t-elle de l'Ère 01 ou de l'ère 04 (question du Kanban de migration 2026-12-11, toujours ouverte).
+
+## Carte / PostGIS (ajouts du 2026-12-15, exploration QGIS + wizemap)
+
+40. **Factions de Frittion/Frillion inversées en base** : `wizemap.capitales` donne Frittion=Yamé et Frillion=Gamé, contre le canon Obsidian et `wizecosm.wiz_geographie` (Ktana Gamé/Frittion, N'Yla Yamé/Frillion). Le site carte affiche le canon Obsidian avec mention de l'écart DB.
+41. **Garok/Garock** : la table textuelle place Garok comme capitale de Rariss (pays orc) et Crork comme capitale de Cristal (pays nain), alors que la note Nains fait de Garock la capitale naine. Screenshot QGIS 2024 : « Garok » étiqueté dans la zone Rariss, « Cristal » au nord. À arbitrer : capitale naine = Crork ou Garock ?
+42. **Noms des Abysses** : l'aquarelle (`new_map.png`) nomme « Abysses du Kré » et « Abysses de Netré » là où la base et le QGIS 2024 disent Ktana et Nacci. Variantes de nommage à trancher (KrÉ/Netré sont-ils des noms anciens ?).
+43. **Continents découpés par la bordure de carte** : Aldisil est en deux features (Ouest/EST, continent_id 1/2) et Kritia en deux (Nord/SUD, 5/6) dans `wizemap.Continents` — artefacts de l'enroulement sur l'image source (l'Aldisil traverse l'antiméridien), pas des continents distincts. Le site carte les fusionne.
+44. **« Square » QGIS** : les données PostGIS sont en EPSG:4326 lon/lat correctes (rectangle océan 360° × 170°) ; l'aspect carré vu dans QGIS vient de l'emprise/affichage du canvas du projet, pas des coordonnées. Aucune correction de données requise ; le site web utilise une projection équiréctangulaire stricte.
+45. **Pays abyssaux Asiar/Posemagne et archipels Aldisil** (Archipel des Glaciers, Archipel Touchant, archipel Alkir) : présents en base/cartographie, absents des notes narratives — fiches créées le 2026-12-15 comme stubs sourcés, à compléter.
+46. **Fray** : capitale de Contria selon `wizecosm.wiz_geographie` (et Phase 3 développée) — tranche le conflit n°16 en faveur de « capitale de Contria » ; la note Amarthie devra être harmonisée si l'auteur confirme.

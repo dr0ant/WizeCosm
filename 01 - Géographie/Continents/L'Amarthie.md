@@ -68,3 +68,15 @@ Tous les pays d'**Amarthie** sont des monarchies héréditaires, à l’exceptio
 
 ### **10. Relations avec les Autres Continents**
 Avec ses nombreux ports, notamment en **Sterdia**, l'**Amarthie** entretient d'importants échanges avec **La Kramargue** et **La Kritia**. Son influence commerciale dépasse ses frontières, bien que l'épuisement de ses ressources minières la pousse à chercher de nouveaux territoires à exploiter.
+
+## Toponymes cartographiques (PostGIS wizemap, export 2026-12-15)
+
+> Source : projet QGIS `WizeCosmMapQGIS.qgz` (2025-10-26) / PostGIS `wizecosm_NAS.wizemap` (exporté le 2026-12-15), assignation spatiale continent/pays recalculée. Noms et factions DB ≠ canon Obsidian : voir `_migration-audit/conflits-a-arbitrer.md` § Carte/PostGIS.
+
+- **Capitales** : Glothäm; Fray; Akÿl; Koma
+- **Ports** : Ancien Port Commercial de Koma (OLD)
+- **Lacs** : L'heure; Le Yuv; Le gIs; L'Outre; Le Marais; L'Onde
+- **Rivières/fleuves** : Le Nom (fle); La Maille (fle); Le Rah (fle); Le Nas (fle); Le Fluss (fle); Le Xeuh (fle); Le Jus (fle); Le Cab (fle); Le Grand (fle); L'invivable (fle); Le Jah (fle); La Lur (riv); La Sienne (riv); La Jarre (riv); La Gamine (riv); La Sille (riv); L'indrialle (riv); L'Onduline (riv); L'Assimile (riv); La Dicapi (riv); L'Arthimir (riv); L'Alchimie (riv); La Cosm (riv); La Louve (riv); La Chienne (riv); L'Ins (riv); L'Ass (riv); L'Alpuch (riv); La Réponse (riv); L'Algéo (riv); La Tigne (riv); La Ymmyr (riv); La Collaie (riv); La Trappeuse (riv); L'Aricharah (riv); La Lit (riv); La Nulle (riv); La Joie (riv); La Revenante (riv); La Carte (riv); La Rivière (riv); Le Khise (riv); La Pluie (riv); La Temporalité (riv); La Trevie (riv); L'Histoire (riv); La Grande Histoire (riv); La Tartinne (riv); La Loupe (riv); La Ligne (riv); La Gauche (riv); La Droite (riv); La Deule (riv); La Coulée (riv); La Magnifique (riv); L'Horrible (riv); L'Arride (riv); L'Arrivée (riv); Le Vaillante (riv); La Belle (riv); La Laide (riv); L'Enfantine (riv); La Minuscule (riv); La Riveira (riv); La Jeanne (riv); La Léontine (riv)
+- **Zones de front** (niveau d'altération DB 1–5) : La Foret Noire de Glothäm (alt. 5); Port Maré (alt. 3); Plaine ensoleillée (alt. 1); Le mourroir de Trevie (alt. 3)
+- **Villes (points)** : —
+- **Formes urbaines cartographiées** : Glothäm
