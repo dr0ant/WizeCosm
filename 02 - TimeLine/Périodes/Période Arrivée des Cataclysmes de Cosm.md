@@ -1,3 +1,12 @@
+---
+timeline_id: 18
+timeline_type: Periode
+debut: 14227
+fin: 14791
+duree_ans: 564
+revision_chronologie: 2026-12-16
+---
+
 > **Provenance migration Evernote** — note importée depuis « 07 - Migration EVERNOTE/01.1 - Les Ères & Périodes Résumées/02 - Périodes/Période Arrivée des Cataclysmes de Cosm.md » le 2026-12-10. Contenu non promu automatiquement au canon ; à recouper avec la source et à arbitrer.
 
 L'énergie accumulée dans la terre & dans les mers déclencha des tempêtes & des catastrophes naturelles. Et puis durant ces intempéries, des formes de vie jaillirent de ces catastrophes. 

@@ -1,3 +1,12 @@
+---
+timeline_id: 10
+timeline_type: Periode
+debut: 8198
+fin: 9396
+duree_ans: 1198
+revision_chronologie: 2026-12-16
+---
+
 > **Provenance migration Evernote** — note importée depuis « 07 - Migration EVERNOTE/01.1 - Les Ères & Périodes Résumées/02 - Périodes/Période  Développement des peuples sous marin en Empire.md » le 2026-12-10. Contenu non promu automatiquement au canon ; à recouper avec la source et à arbitrer.
 
 Dans les abysses comme la vie pour les autres races n'était pas réellement possible, une seule race régnait en maître les Phoséidiens. Ils représentaient alors la plus grande population mondiale juste devant les Hommes.

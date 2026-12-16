@@ -46,3 +46,7 @@ Détail scène par scène : `04 - Arcs/` (voir l'index des Arcs pour les version
 - **Émergence de l'Archipel des Îles émergées** : amplificateur de la Grande Guerre (bloc B) contre découverte d'Arc 1 (bloc C). Ordre relatif non tranché.
 - **Échelle globale** : span Aeon ≈ 4 200 ans contre « fondation de Garock il y a plus de 20 000 ans » (note Nains).
 - **Grande Scission / Éveil du Cosm** : noms présents uniquement dans `summary.md` (non canonique) ; en `00 - Univers`, la « Grande Scission » est elfique (Elfs de l'arbre/Sar-Elfs).
+
+## E. Révision NAS 2026-12-16 (alignement service Timeline ↔ vault)
+
+Le service NAS `wizecosm-timeline` (frame Aeon 3 : 2677→38162) est aligné sur l'échelle **hybride temps profond** décidée par l'auteur : ères profondes inchangées (2677→20423), séquence narrative compressée en années consécutives (Guerre des Cosmers 21348 → ellipse 15 ans → union 21366-21388 → Arcs 1-6 → paix 21390). Durées d'arcs : 0-15 ans (avant : jusqu'à 2 198 ans). Le conflit d'échelle « Garock >20 000 ans » est résolu par ce cadre (présent ≈ 21390) ; les conflits pluie d'étoiles et archipel restent ouverts. Détail item par item : [[Chronologie réconciliée 2026-12-16]].

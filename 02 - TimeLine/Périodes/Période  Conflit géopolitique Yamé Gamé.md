@@ -1,3 +1,12 @@
+---
+timeline_id: 34
+timeline_type: Periode
+debut: 20777
+fin: 21347
+duree_ans: 570
+revision_chronologie: 2026-12-16
+---
+
 > **Provenance migration Evernote** — note importée depuis « 07 - Migration EVERNOTE/01.1 - Les Ères & Périodes Résumées/02 - Périodes/Période  Conflit géopolitique Yamé Gamé.md » le 2026-12-10. Contenu non promu automatiquement au canon ; à recouper avec la source et à arbitrer.
 
 

@@ -1,3 +1,12 @@
+---
+timeline_id: 15
+timeline_type: Periode
+debut: 17327
+fin: 17514
+duree_ans: 187
+revision_chronologie: 2026-12-16
+---
+
 > **Provenance migration Evernote** — note importée depuis « 07 - Migration EVERNOTE/01.1 - Les Ères & Périodes Résumées/02 - Périodes/Période  Guerre finale contre les Cataclysmes.md » le 2026-12-10. Contenu non promu automatiquement au canon ; à recouper avec la source et à arbitrer.
 
 Le moment était venu d'entamer l'ultime guerre contre les cataclysmes. Les grands ingénieurs avait développé une méthode pour aspirer le Cosm des cataclysmes qui était testée depuis des mois...

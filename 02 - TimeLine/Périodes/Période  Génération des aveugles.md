@@ -1,3 +1,12 @@
+---
+timeline_id: 7
+timeline_type: Periode
+debut: 4843
+fin: 6090
+duree_ans: 1247
+revision_chronologie: 2026-12-16
+---
+
 > **Provenance migration Evernote** — note importée depuis « 07 - Migration EVERNOTE/01.1 - Les Ères & Périodes Résumées/02 - Périodes/Période  Génération des aveugles.md » le 2026-12-10. Contenu non promu automatiquement au canon ; à recouper avec la source et à arbitrer.
 
 [Ère 01 - Pré - Histoire](app://obsidian.md/%C3%88re%20%2001%20-%20Pr%C3%A9%20-%20Histoire)

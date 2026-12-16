@@ -1,3 +1,12 @@
+---
+timeline_id: 13
+timeline_type: Periode
+debut: 10623
+fin: 10805
+duree_ans: 182
+revision_chronologie: 2026-12-16
+---
+
 > **Provenance migration Evernote** — note importée depuis « 07 - Migration EVERNOTE/01.1 - Les Ères & Périodes Résumées/02 - Périodes/Période  L'Éveil du Vikthan Ancestral.md » le 2026-12-10. Contenu non promu automatiquement au canon ; à recouper avec la source et à arbitrer.
 
 inspiration

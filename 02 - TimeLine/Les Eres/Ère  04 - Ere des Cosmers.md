@@ -1,3 +1,12 @@
+---
+timeline_id: 4
+timeline_type: Ere
+debut: 20423
+fin: 21390
+duree_ans: 967
+revision_chronologie: 2026-12-16
+---
+
 > **Provenance migration Evernote** — note importée depuis « 07 - Migration EVERNOTE/01.1 - Les Ères & Périodes Résumées/01 - Ères/Ère  04 - Ere des Cosmers.md » le 2026-12-10. Contenu non promu automatiquement au canon ; à recouper avec la source et à arbitrer.
 
 ![[Pasted image 20231211212123.png]]

@@ -1,3 +1,12 @@
+---
+timeline_id: 8
+timeline_type: Periode
+debut: 6090
+fin: 7070
+duree_ans: 980
+revision_chronologie: 2026-12-16
+---
+
 > **Provenance migration Evernote** — note importée depuis « 07 - Migration EVERNOTE/01.1 - Les Ères & Périodes Résumées/02 - Périodes/Période  Premiers voyants.md » le 2026-12-10. Contenu non promu automatiquement au canon ; à recouper avec la source et à arbitrer.
 
 La première génération de voyant avait soif de découverte et d'aventure. Maintenant qu'ils pouvaient se voir, la civilisation devint de plus en plus race-centrée.

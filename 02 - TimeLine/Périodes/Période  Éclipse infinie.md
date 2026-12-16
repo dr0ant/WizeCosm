@@ -1,3 +1,12 @@
+---
+timeline_id: 5
+timeline_type: Periode
+debut: 2677
+fin: 3389
+duree_ans: 712
+revision_chronologie: 2026-12-16
+---
+
 > **Provenance migration Evernote** — note importée depuis « 07 - Migration EVERNOTE/01.1 - Les Ères & Périodes Résumées/02 - Périodes/Période  Éclipse infinie.md » le 2026-12-10. Contenu non promu automatiquement au canon ; à recouper avec la source et à arbitrer.
 
 [Ère 01 - Pré - Histoire](app://obsidian.md/%C3%88re%20%2001%20-%20Pr%C3%A9%20-%20Histoire)

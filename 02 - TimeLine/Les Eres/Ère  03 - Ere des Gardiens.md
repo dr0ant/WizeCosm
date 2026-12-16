@@ -1,3 +1,12 @@
+---
+timeline_id: 3
+timeline_type: Ere
+debut: 18462
+fin: 20423
+duree_ans: 1961
+revision_chronologie: 2026-12-16
+---
+
 > **Provenance migration Evernote** — note importée depuis « 07 - Migration EVERNOTE/01.1 - Les Ères & Périodes Résumées/01 - Ères/Ère  03 - Ere des Gardiens.md » le 2026-12-10. Contenu non promu automatiquement au canon ; à recouper avec la source et à arbitrer.
 
 ![[Pasted image 20231211212158.png]]
