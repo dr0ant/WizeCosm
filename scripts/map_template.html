@@ -4,13 +4,22 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Carte du monde de WizeCosm — Globe & carte interactive</title>
+<meta name="description" content="Carte interactive du monde de WizeCosm : globe rotatif, pays, capitales, ports, rivières et zones de front. Recherchez un lieu, mesurez les distances, explorez les abysses.">
+<meta name="theme-color" content="#070b14">
+<meta property="og:type" content="website"><meta property="og:title" content="Carte du monde de WizeCosm">
+<meta property="og:description" content="Globe et carte interactive : pays, capitales, zones de front et abysses de la planète WizeCosm.">
+<meta property="og:image" content="https://dr0ant.github.io/WizeCosm/assets/logo.png">
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;800&family=Alegreya:ital,wght@0,400;0,500;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;800&family=Alegreya:ital,wght@0,400;0,500;0,700;1,400&display=swap" rel="stylesheet">
 <link rel="icon" href="../assets/logo-mark.png">
 <style>
-  :root{--ink:#e8c87a;--sea:#7fd4ff;--gold:#b5893c;--gold2:#e8c87a;--paper:#0a0e17;--dark:#070b14;--mut:#8b93a5;--panel:#111a2b}
+  :root{--ink:#e8c87a;--sea:#7fd4ff;--gold:#b5893c;--gold2:#e8c87a;--gold-dim:#6b5320;--paper:#0a0e17;--void:#06090f;--dark:#070b14;--mut:#9aa3b5;--panel:#111a2b;--line:#33415e;--ember:#ff5a3c}
   *{box-sizing:border-box}
+  :focus-visible{outline:2px solid var(--gold2);outline-offset:2px;border-radius:4px}
+  .skiplink{position:absolute;left:-999px;top:0;background:var(--gold2);color:#171106!important;padding:.5em 1em;font-family:system-ui,sans-serif;font-weight:700;z-index:2000}
+  .skiplink:focus{left:.5em;top:.5em}
   body{margin:0;font-family:'Alegreya',Georgia,'Iowan Old Style',Palatino,serif;background:linear-gradient(180deg,#0d1526 0,#0a0e17 340px);background-color:var(--paper);color:#d5dce8}
   header.site{background:rgba(7,11,20,.96);border-bottom:2px solid #6b5320;box-shadow:0 2px 18px rgba(0,0,0,.6);color:#f3ead8;padding:.55em 1.2em;display:flex;flex-wrap:wrap;gap:1em;align-items:center;position:sticky;top:0;z-index:1200}
   header.site a{color:#d8dee9;text-decoration:none;font-family:system-ui,sans-serif;font-size:.92em}
@@ -24,6 +33,18 @@
   .toolbar select{background:#16283f;color:#d8dee9}
   .toolbar label{display:inline-flex;gap:.3em;align-items:center;cursor:pointer}
   .toolbar input[type=checkbox]{accent-color:var(--gold)}
+  .toolbar input[type=search]{font:inherit;padding:.35em .9em;border:1px solid #4a3a1a;background:#0e1626;color:#e8e2d2;border-radius:20px;min-width:210px}
+  .toolbar .cnt{font-size:.78em;color:var(--gold2);background:rgba(181,137,60,.14);border:1px solid var(--gold-dim);border-radius:10px;padding:0 .4em}
+  .toolbar .sep{width:1px;height:1.4em;background:linear-gradient(180deg,transparent,var(--gold-dim),transparent);margin:0 .2em}
+  #measure-out{color:var(--gold2);font-weight:700}
+  .compass{position:absolute;top:12px;right:12px;width:74px;height:74px;z-index:600;pointer-events:none;opacity:.92}
+  .legend{background:var(--panel);border:1px solid #4a3a1a;border-radius:10px;padding:.5em 1em;margin:.8em 0;font-family:system-ui,sans-serif;font-size:.88em}
+  .legend summary{font-family:'Cinzel',Georgia,serif;color:var(--gold2);letter-spacing:.06em;cursor:pointer;padding:.3em 0}
+  .legend ul{list-style:none;margin:.4em 0;padding:0}
+  .legend li{display:flex;gap:.6em;align-items:center;padding:.16em 0}
+  .sw{width:16px;height:16px;border-radius:4px;flex:none;border:1px solid rgba(255,255,255,.35)}
+  .nearby button{display:block;width:100%;text-align:left;font:inherit;font-size:.92em;padding:.35em .7em;margin:.25em 0;border:1px solid #4a3a1a;background:#16283f;color:#d8dee9;border-radius:8px;cursor:pointer}
+  .nearby button:hover{border-color:var(--gold);color:var(--gold2)}
   .layout{display:flex;gap:0;align-items:stretch}
   #stage{flex:1 1 auto;position:relative;height:calc(100vh - 150px);min-height:480px;background:radial-gradient(ellipse at 50% 40%,#16324f 0%,#0a1626 70%)}
   #globe-wrap,#map{position:absolute;inset:0}
@@ -43,7 +64,9 @@
   aside dt{font-family:system-ui,sans-serif;font-size:.78em;text-transform:uppercase;letter-spacing:.05em;color:var(--gold);padding-top:.15em}
   aside dd{margin:0}
   .marker{position:absolute;transform:translate(-50%,-130%);pointer-events:auto;cursor:pointer;font-family:'Cinzel',Georgia,serif;font-size:11px;letter-spacing:.04em;color:#ffe9b0;text-shadow:0 1px 3px #000;text-align:center;white-space:nowrap}
-  .marker .dot{display:block;width:9px;height:9px;margin:2px auto 0;border-radius:50%;background:#e8c87a;border:1.5px solid #fff3d6;box-shadow:0 0 6px #000}
+  .marker .dot{display:block;width:9px;height:9px;margin:2px auto 0;border-radius:50%;background:#e8c87a;border:1.5px solid #fff3d6;box-shadow:0 0 6px #000;animation:pulse 2.4s ease-in-out infinite}
+  @keyframes pulse{0%,100%{box-shadow:0 0 4px rgba(232,200,122,.4)}50%{box-shadow:0 0 14px rgba(232,200,122,.95)}}
+  @media (prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;animation:none!important}html{scroll-behavior:auto}}
   .clabel{position:absolute;transform:translate(-50%,-50%);pointer-events:none;font-family:'Cinzel',Georgia,serif;font-size:15px;letter-spacing:.14em;color:#fff8e6;text-shadow:0 1px 4px #000,0 0 12px #000;text-transform:uppercase}
   .hint{font-family:system-ui,sans-serif;font-size:.82em;color:var(--mut);margin-top:1em}
   footer{padding:1em;font-family:system-ui,sans-serif;font-size:.85em;color:var(--mut);border-top:2px solid #6b5320;background:#070b14}
@@ -52,6 +75,7 @@
 </style>
 </head>
 <body>
+<a class="skiplink" href="#info">Aller à la fiche du lieu</a>
 <header class="site">
   <a class="brand" href="../"><img src="../assets/logo-mark.png" alt="">WIZECOSM</a>
   <nav>
@@ -60,14 +84,17 @@
     <a href="../03%20-%20Personnages/03%20-%20Personnages%20HOME.html">Personnages</a>
     <a href="../04%20-%20Arcs/04%20-%20Arcs%20HOME.html">Arcs</a>
     <a href="../02%20-%20TimeLine/Globale%20TimeLine.html">Chronologie</a>
-    <a href="./"><strong>Carte du monde</strong></a>
+    <a href="./" aria-current="page"><strong>Carte du monde</strong></a>
   </nav>
 </header>
 
-<div class="toolbar">
-  <button id="btn-globe" class="active">🌍 Globe</button>
-  <button id="btn-flat">🗺️ Carte plate</button>
+<div class="toolbar" role="toolbar" aria-label="Outils de la carte">
+  <button id="btn-globe" class="active" aria-pressed="true">Globe</button>
+  <button id="btn-flat" aria-pressed="false">Carte plate</button>
   <label><input type="checkbox" id="chk-rotate" checked> Rotation auto</label>
+  <button id="btn-measure" aria-pressed="false" title="Carte plate uniquement : cliquez deux points ou plus pour mesurer">Mesurer une distance</button>
+  <span id="measure-out" role="status"></span>
+  <span class="sep" aria-hidden="true"></span>
   <span id="layers-flat">
     <label><input type="checkbox" class="lyr" data-layer="pays" checked> Pays</label>
     <label><input type="checkbox" class="lyr" data-layer="capitales" checked> Capitales</label>
@@ -77,15 +104,26 @@
     <label><input type="checkbox" class="lyr" data-layer="front_zones" checked> Zones de front</label>
     <label><input type="checkbox" class="lyr" data-layer="villes"> Villes</label>
   </span>
-  <select id="search"><option value="">🔎 Rechercher un lieu…</option></select>
+  <button id="lyr-all" type="button">Tout afficher</button>
+  <button id="lyr-none" type="button">Tout masquer</button>
+  <span class="sep" aria-hidden="true"></span>
+  <label for="search">Rechercher <input type="search" id="search" list="places" autocomplete="off" placeholder="Un lieu… (ex. Glothäm, Kritia)"></label>
+  <datalist id="places"></datalist>
 </div>
 
 <div class="layout">
   <div id="stage">
     <div id="globe-wrap"></div>
     <div id="map"></div>
+    <svg class="compass" viewBox="0 0 100 100" aria-hidden="true">
+      <circle cx="50" cy="50" r="44" fill="rgba(7,11,20,.55)" stroke="#b5893c" stroke-width="1.5"/>
+      <polygon points="50,8 55,50 50,92 45,50" fill="#e8c87a" opacity=".9"/>
+      <polygon points="8,50 50,45 92,50 50,55" fill="#7fd4ff" opacity=".55"/>
+      <circle cx="50" cy="50" r="4" fill="#e8c87a"/>
+      <text x="50" y="20" text-anchor="middle" fill="#f3ead8" font-family="Cinzel,serif" font-size="13" font-weight="700">N</text>
+    </svg>
   </div>
-  <aside id="info">
+  <aside id="info" aria-live="polite">
     <span class="badge">Monde de WizeCosm</span>
     <h2>La planète WizeCosm</h2>
     <p>Glissez le globe pour explorer, cliquez une capitale (◉) ou un pays pour ouvrir sa fiche.
@@ -95,6 +133,15 @@
       <dt>Abysses</dt><dd>Ktana (Gamé), N'Yla (Yamé), Nacci (ancien empire), Abysses oubliés</dd>
       <dt>Source</dt><dd>QGIS <em>WizeCosmMapQGIS.qgz</em> (2025-10-26) · PostGIS <code>wizecosm_NAS.wizemap</code></dd>
     </dl>
+    <details class="legend" open><summary>LÉGENDE</summary><ul>
+      <li><span class="sw" style="background:#e8c87a"></span> Continents</li>
+      <li><span class="sw" style="background:#ffffff"></span> Pays</li>
+      <li><span class="sw" style="background:#e3b341"></span> Capitales — or&nbsp;: Yamé · bleu&nbsp;: Gamé · gris&nbsp;: neutre</li>
+      <li><span class="sw" style="background:#9fd8ff"></span> Abysses</li>
+      <li><span class="sw" style="background:#ff5a3c"></span> Zones de front (altération croissante)</li>
+      <li><span class="sw" style="background:#7fd4ff"></span> Rivières &amp; lacs</li>
+    </ul><p class="hint">Grille équiréctangulaire −180°…180° / −90°…90°. L’outil Mesurer exprime les distances en degrés de cette grille (l’échelle en kilomètres n’est pas encore canonique). Nord en haut sur la carte plate ; la rose des vents indique le nord du globe.</p></details>
+    <p class="hint">Astuce : sur la carte plate, activez <strong>Mesurer une distance</strong> puis cliquez vos points. Les fiches proposent les lieux proches du même type.</p>
     <p class="hint">Données : polygones PostGIS simplifiés (export 2026-12-15). Les noms/faction DB sont signalés quand ils divergent du canon Obsidian (Frittion/Frillion, Garok…). Voir le <a href="../_migration-audit/conflits-a-arbitrer.html">document des arbitrages</a>.</p>
   </aside>
 </div>
@@ -105,6 +152,8 @@
 <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
 <script>
 const $ = s => document.querySelector(s);
+const REDUCED = matchMedia("(prefers-reduced-motion: reduce)").matches;
+if (REDUCED) $("#chk-rotate").checked = false;
 const DATA = {};
 let featuresIndex = []; // {name, kind, props, feature, centroid:[lat,lon]}
 async function loadAll(){
@@ -118,13 +167,19 @@ async function loadAll(){
       featuresIndex.push({name:p.name||"?", kind:p.kind||layer, props:p, feature:f, centroid:c, layer});
     }
   }
-  const sel = $("#search");
+  const dl = $("#places");
   const sorted = [...featuresIndex].filter(f=>["continent","pays","capitale","abysses","port"].includes(f.kind))
     .sort((a,b)=>a.name.localeCompare(b.name,"fr"));
   for (const f of sorted){
     const o = document.createElement("option");
-    o.value = featuresIndex.indexOf(f); o.textContent = `${f.name} (${f.kind})`;
-    sel.appendChild(o);
+    o.value = f.name; o.label = f.kind;
+    dl.appendChild(o);
+  }
+  // per-layer counts in the toolbar (MMO codex pattern)
+  for (const cb of document.querySelectorAll(".lyr")){
+    const layer = cb.dataset.layer, n = (DATA[layer]?.features||[]).length;
+    const span = document.createElement("span"); span.className = "cnt"; span.textContent = n;
+    cb.closest("label").appendChild(span);
   }
 }
 function centroidOf(geom){
@@ -154,9 +209,29 @@ function showInfo(f){
   const [lat,lon] = f.centroid || [0,0];
   row("Coordonnées", `${lat.toFixed(2)}°, ${lon.toFixed(2)}° (équiréctangulaire)`);
   const link = p.note ? `<p><a href="../${p.note.split("/").map(encodeURIComponent).join("/")}">Lire la note dans le vault →</a></p>` : "";
+  // nearby places of the same kind (place-page cross-links, LOTR atlas pattern)
+  let nearby = [];
+  if (f.centroid){
+    const [la,lo] = f.centroid;
+    nearby = featuresIndex.filter(x=>x!==f && x.kind===f.kind && x.centroid)
+      .map(x=>({x, d: Math.hypot(x.centroid[0]-la, x.centroid[1]-lo)}))
+      .sort((a,b)=>a.d-b.d).slice(0,5);
+  }
+  const nearHtml = nearby.length ? `<h3 style="font-family:'Cinzel',Georgia,serif;color:#e8c87a;margin:1em 0 .3em">Lieux proches</h3><div class="nearby">` +
+    nearby.map(({x})=>`<button type="button" data-near="${featuresIndex.indexOf(x)}">${x.name}<span style="color:#8b93a5"> — ${x.kind||""}</span></button>`).join("") + `</div>` : "";
   el.innerHTML = `<span class="badge">${p.kind||""}</span><h2>${p.name||""}</h2>
-    ${p.desc?`<p>${p.desc}</p>`:""}<dl>${rows.join("")}</dl>${link}
+    ${p.desc?`<p>${p.desc}</p>`:""}<dl>${rows.join("")}</dl>${link}${nearHtml}
     <p class="hint">Source : PostGIS wizemap / QGIS WizeCosmMapQGIS.qgz.</p>`;
+  el.querySelectorAll("[data-near]").forEach(b => b.addEventListener("click", () => focusFeature(featuresIndex[+b.dataset.near])));
+}
+function focusFeature(f){
+  if(!f) return;
+  showInfo(f);
+  if($("#btn-flat").classList.contains("active") && typeof flat!=="undefined" && flat){
+    try { const b = L.geoJSON(f.feature).getBounds(); if(b.isValid()) flat.fitBounds(b.pad(0.35)); } catch(e){}
+  } else if(typeof globe!=="undefined" && globe && f.centroid){
+    globe.rotateTo(f.centroid[0], f.centroid[1]);
+  }
 }
 /* ---------- point in polygon (for globe picking) ---------- */
 function pipRing(pt, ring){
@@ -275,6 +350,7 @@ const flatLayers = {};
 function initFlat(){
   const crs = L.CRS.Simple;
   const map = L.map("map", {crs, minZoom:-3, maxZoom:4, zoomControl:true});
+  map.on("click", e => measureClick(e.latlng));
   L.imageOverlay("./texture.jpg", [[-90,-180],[90,180]]).addTo(map);
   map.fitBounds([[-80,-175],[80,175]]);
   const styles = {
@@ -316,6 +392,8 @@ function initFlat(){
 function setView(flatMode){
   $("#btn-globe").classList.toggle("active", !flatMode);
   $("#btn-flat").classList.toggle("active", flatMode);
+  $("#btn-globe").setAttribute("aria-pressed", !flatMode);
+  $("#btn-flat").setAttribute("aria-pressed", flatMode);
   $("#globe-wrap").style.display = flatMode ? "none" : "block";
   $("#map").style.display = flatMode ? "block" : "none";
   if(flatMode){
@@ -325,15 +403,42 @@ function setView(flatMode){
 }
 $("#btn-globe").onclick = () => setView(false);
 $("#btn-flat").onclick = () => setView(true);
-$("#search").addEventListener("change", e=>{
-  const f = featuresIndex[+e.target.value]; if(!f) return;
-  showInfo(f);
-  if($("#btn-flat").classList.contains("active") && flat){
-    const b = L.geoJSON(f.feature).getBounds(); if(b.isValid()) flat.fitBounds(b.pad(0.35));
-  } else if(globe){
-    globe.rotateTo(f.centroid[0], f.centroid[1]);
-  }
+function searchGo(){
+  const v = $("#search").value.trim().toLowerCase(); if(!v) return;
+  const f = featuresIndex.find(x=>x.name.toLowerCase()===v)
+        || featuresIndex.find(x=>x.name.toLowerCase().includes(v));
+  if(f) focusFeature(f);
+}
+$("#search").addEventListener("change", searchGo);
+$("#search").addEventListener("keydown", e=>{ if(e.key==="Enter"){ e.preventDefault(); searchGo(); }});
+/* layer show/hide all */
+for (const [id, on] of [["#lyr-all", true], ["#lyr-none", false]]){
+  $(id).addEventListener("click", ()=>{
+    document.querySelectorAll(".lyr").forEach(cb=>{ cb.checked = on; cb.dispatchEvent(new Event("change")); });
+  });
+}
+/* ---------- measure tool (flat map) ---------- */
+let measuring = false, measurePts = [], measureGroup = null;
+$("#btn-measure").addEventListener("click", ()=>{
+  if($("#btn-flat").classList.contains("active") === false) setView(true);
+  measuring = !measuring;
+  $("#btn-measure").classList.toggle("active", measuring);
+  $("#btn-measure").setAttribute("aria-pressed", measuring);
+  if(!measuring){ measurePts = []; if(measureGroup){ measureGroup.clearLayers(); } $("#measure-out").textContent = ""; }
+  else $("#measure-out").textContent = "Cliquez vos points sur la carte plate…";
 });
+function measureClick(latlng){
+  if(!measuring || !flat) return;
+  if(!measureGroup){ measureGroup = L.layerGroup().addTo(flat); }
+  measurePts.push(latlng);
+  L.circleMarker(latlng, {radius:5, color:"#171106", fillColor:"#e8c87a", fillOpacity:1, weight:1.5}).addTo(measureGroup);
+  if(measurePts.length > 1){
+    L.polyline(measurePts, {color:"#e8c87a", weight:2, dashArray:"5 4"}).addTo(measureGroup);
+    let d = 0;
+    for(let i=1;i<measurePts.length;i++){ const a=measurePts[i-1], b=measurePts[i]; d += Math.hypot(b.lat-a.lat, b.lng-a.lng); }
+    $("#measure-out").textContent = `Distance : ${d.toFixed(1)}° (grille équiréctangulaire)`;
+  }
+}
 (async () => {
   await loadAll();
   globe = initGlobe();
